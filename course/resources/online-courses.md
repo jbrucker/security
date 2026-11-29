@@ -1,5 +1,5 @@
 ---
-title: Online Security Courses
+title: Online Courses
 ---
 
 1. [204437/219441 Computer System Security][paruj-security-2025] 2025 course by Prof. Paruj at K.U.

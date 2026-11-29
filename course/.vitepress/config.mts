@@ -40,7 +40,7 @@ export default defineConfig({
     nav: [
       { text: 'Syllabus', link: '/index' },
       { text: 'Weeks', link: '/week01/' },
-      { text: 'Resources', link: '/resources/lab-setup' },
+      { text: 'Resources', link: '/resources/' },
     ],
 
     sidebar: [

@@ -1,4 +1,4 @@
-site_name: Demo Course
+site_name: Computer Systems Security
 site_description: Course materials
 # Set to your published URL (GitHub Pages: https://<user>.github.io/<repo>/)
 site_url: https://jbrucker.github.io/security/mkdocs/
@@ -50,7 +50,9 @@ nav:
       - Threat Model:             week01/threat-model.md
     - "Week 2: Encryption":       week02/index.md
   - Resources:
-    - Lab setup:                  resources/lab-setup.md
+    - Online Courses:             resources/online-coures.md
+    - Security Podcasts:          resources/podcasts.md
+    - Reading:                    resources/readings.md
   - About:                        about/course-description.md
 
 # Pages in the folders but deliberately not in nav (exercises, assignments)
