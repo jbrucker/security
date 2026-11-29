@@ -54,6 +54,7 @@ jobs:
 
       - name: Configure site for Pages and Create upload
         uses: actions/configure-pages@v4
+      - name: Package site documents
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
