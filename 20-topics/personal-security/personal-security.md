@@ -62,7 +62,6 @@ Also use 2FA for your Github account.  Github *requires* this for some situation
 
 2 Review every "Security" setting in each web browser you use.  Write down any changes you make to increase security.
 
-
 ## Case Study: LastPass
 
 LastPass is a password manager.  It stores all your passwords in an encrypted file called a "vault".

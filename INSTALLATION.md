@@ -8,8 +8,8 @@ my-course/
 ├── course/               # custom docs dir (set this in mkdocs.yml)
 │   ├── index.md          # schedule, policies
 │   ├── about/ 
-│   ├── 01-week1/
-│   ├── 02-week2/
+│   ├── week01/
+│   ├── week02/
 │   ├── resources/
 │   └── .vitepress/
 │       ├── cache/        # "npm run clean" to clear this
@@ -20,7 +20,7 @@ my-course/
 │
 ├── 10-inbox/
 ├── 20-topics/            # topics I am still learning
-├── 30-drafts/            # under construction
+├── 30-drafts/            # topics under construction
 ├── private/
 ├── .gitignore
 ├── .github/workflows

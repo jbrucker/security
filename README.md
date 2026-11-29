@@ -1,6 +1,23 @@
-## Formatting and Site Content
+# Computer Systems Security
 
-1. Google Docs
+This repo contains course material for "*Computer Systems Security*" at Kasetsart University, Bangkok, Thailand.
+
+For KU students, Github Classroom is the main access point for weekly syllabus and assignments.
+
+This site is intended for notes, supplements, and reading material.
+
+Formatted version of this site is on [Github Pages](https://jbrucker.github.io/security/).  I'm experimenting with 2 formatters:
+
+- [Mkdocs](https://jbrucker.github.io/security/mkdocs/) 
+- [VitePress](https://jbrucker.github.io/security/vite/)  
+
+---
+
+## Course Content
+
+*These are my personal development notes*
+
+1. Google Docs - linked to Google Classroom for this course
 2. Markdown-based formatters
     - Mkdocs
     - VitePress, formatting same as VS Code markdown
@@ -24,12 +41,12 @@ security/
 ├── code/                 # code for exercises, a separate repo(s)
 ├── course/
 │   ├── index.md          # syllabus, schedule table, policies
-│   ├── 01-intro-threat-models/
+│   ├── week01/
 │   │   ├── index.md          # the weekly page
 │   │   ├── slides.md         # or slides.pdf
 │   │   ├── exercise.md
 │   │   └── assets/
-│   ├── 02-cryptography/
+│   ├── week02/
 │   │   └── ...
 │   └── resources/        # books, articles, lab setup
 ├── 00-indox/             # unprocessed
@@ -42,21 +59,6 @@ security/
 ├── teaching/             # guides to teaching and technology
 ```
 
-
-## Install mkdocs
-
-```shell
-python3 -m venv env
-source env/bin/activate
-# or use a better package manager
-pip install mkdocs-material
-
-# serve it
-mkdocs serve
-
-```
-
-TODO: Create git repo, Github Pages site, `.gitignore`.
 
 ### Adding Topics to Navigation
 
@@ -97,8 +99,8 @@ security-course/
 │   ├── .vitepress/config.mts      # nav, sidebar, Mermaid
 │   ├── index.md                   # syllabus + schedule table
 │   ├── weeks/
-│   │   ├── 01-week1/ (index.md, exercise.md)
-│   │   └── 02-week2/ (index.md, exercise.md, assignment.md)
+│   │   ├── week01/ (index.md, exercise.md)
+│   │   └── week02/ (index.md, exercise.md, assignment.md)
 │   ├── resources/lab-setup.md
 │   └── public/slides/             # put slide PDFs here
 ├── templates/week-template.md     # copy to start a new week
@@ -111,7 +113,7 @@ security-course/
 - **Adding or reordering weeks:** edit the `weeks` array at the top of `config.mts`. Each week is one line.
 - **Weekly template:** every week page has the same sections (Due this week, Before class, In class, After class, Key concepts). The "Due this week" box uses VitePress's `::: tip` and `::: warning` containers, so it stands out.
 - **Diagrams:** each week has a Mermaid example, a flowchart in week 1 and a sequence diagram in week 2. Replace them with your own.
-- **Slides:** the PDF links point to `/slides/01-week1.pdf` and so on. Put the files in `course/public/slides/`. Dead-link checking is disabled for PDFs so the build works before they exist.
+- **Slides:** the PDF links point to `/slides/week01.pdf` and so on. Put the files in `course/public/slides/`. Dead-link checking is disabled for PDFs so the build works before they exist.
 - **Base path:** `base: '/security-course/'` suits GitHub Pages at `user.github.io/security-course/`. Change it to match your repo name, or to `'/'` if you host at a domain root.
 - **Private material:** `drafts/` and `notes/` sit outside `course/`, so they can never be published. `notes/` is also in `.gitignore`.
 - **Deploy:** push to `main` on GitHub and enable Pages with the source set to GitHub Actions. The included workflow builds and publishes the site. To use your own server instead, run `npm run docs:build` and rsync `course/.vitepress/dist/`.

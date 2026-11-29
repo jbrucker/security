@@ -1,0 +1,63 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  mkdocs:
+    name: Build MkDocs pages
+    uses: ./.github/workflows/build-mkdocs.yml
+
+  vitepress:
+    name: Build VitePress pages
+    uses: ./.github/workflows/build-vitepress.yml
+
+  deploy:
+    name: Assemble pages and deploy
+    needs: [mkdocs, vitepress]
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository (for site index page)
+        uses: actions/checkout@v4
+
+      - name: Download MkDocs build into _site/mkdocs
+        uses: actions/download-artifact@v4
+        with:
+          name: mkdocs-site
+          path: _site/mkdocs
+
+      - name: Download VitePress build into _site/vitepress
+        uses: actions/download-artifact@v4
+        with:
+          name: vitepress-site
+          path: _site/vitepress
+
+      - name: Add landing page (top-level index page)
+        run: bash scripts/make-index.sh _site
+
+      - name: Show the assembled site layout
+        run: find _site -maxdepth 2 | sort
+
+      - name: Configure site for Pages and Create upload
+        uses: actions/configure-pages@v4
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to Github Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

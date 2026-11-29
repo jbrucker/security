@@ -1,0 +1,33 @@
+name: Build VitePress site for GitHub Pages
+
+on:
+  #push:
+  #  branches: [main]
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          VITEPRESS_BASE: /${{ github.event.repository.name }}/vitepress/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vitepress-site
+          path: course/.vitepress/dist
+          if-no-files-found: error
