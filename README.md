@@ -9,7 +9,7 @@ This site is intended for notes, supplements, and reading material.
 Formatted version of this site is on [Github Pages](https://jbrucker.github.io/security/).  I'm experimenting with 2 formatters:
 
 - [Mkdocs](https://jbrucker.github.io/security/mkdocs/) 
-- [VitePress](https://jbrucker.github.io/security/vite/)  
+- [VitePress](https://jbrucker.github.io/security/vitepress/)  
 
 ---
 

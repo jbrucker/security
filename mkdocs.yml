@@ -1,9 +1,9 @@
 site_name: Demo Course
 site_description: Course materials
 # Set to your published URL (GitHub Pages: https://<user>.github.io/<repo>/)
-site_url: https://example.github.io/demo-mkdocs/
+site_url: https://jbrucker.github.io/security/mkdocs/
 docs_dir: course
-edit_uri: https://github.com/jbrucker/blob/master/course/
+edit_uri: https://github.com/jbrucker/security/blob/master/course/
 
 theme:
   name: material

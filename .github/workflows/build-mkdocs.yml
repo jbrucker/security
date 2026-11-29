@@ -8,21 +8,21 @@ on:
 
 jobs:
   build:
+    name: Build MkDocs site
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
       - run: mkdocs build -d site
         env:
-          env:
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/mkdocs/
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: mkdocs-site
           path: site

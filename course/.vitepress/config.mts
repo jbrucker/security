@@ -15,7 +15,7 @@ export default defineConfig({
   // GitHub Pages serves at https://<user>.github.io/<repo>/
   // Set base to '/<repo>/' there. Use '/' for your own web server root.
   //base: '/security-course/',
-  base: '/',
+  base: '/security/vitepress/',
   cleanUrls: true,
   lastUpdated: true,
 

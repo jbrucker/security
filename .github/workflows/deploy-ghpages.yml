@@ -16,15 +16,15 @@ concurrency:
 
 jobs:
   mkdocs:
-    name: Build MkDocs pages
+    name: Build MkDocs site
     uses: ./.github/workflows/build-mkdocs.yml
 
   vitepress:
-    name: Build VitePress pages
+    name: Build VitePress site
     uses: ./.github/workflows/build-vitepress.yml
 
   deploy:
-    name: Assemble pages and deploy
+    name: Assemble and deploy
     needs: [mkdocs, vitepress]
     runs-on: ubuntu-latest
     environment:
@@ -32,16 +32,16 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout repository (for site index page)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Download MkDocs build into _site/mkdocs
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: mkdocs-site
           path: _site/mkdocs
 
       - name: Download VitePress build into _site/vitepress
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: vitepress-site
           path: _site/vitepress
@@ -50,16 +50,16 @@ jobs:
         run: cp site-root/index.html _site/index.html
 
       - name: Show the assembled site layout
-        run: find _site -maxdepth 2 | sort
+        run: find _site -maxdepth 3 | sort
 
       - name: Configure site for Pages
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v6
 
       - name: Package site documents
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
       - name: Deploy to Github Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
