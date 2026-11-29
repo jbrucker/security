@@ -43,7 +43,7 @@ markdown_extensions:
 
 # One entry per week. Reordering weeks = reordering this list.
 nav:
-  - Syllabus:                     course-overview.md
+  - Syllabus:                     index.md
   - Topics:
     - Week 1: 
       - Introduction:             week01/introduction.md

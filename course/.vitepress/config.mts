@@ -38,7 +38,7 @@ export default defineConfig({
 
   themeConfig: {
     nav: [
-      { text: 'Syllabus', link: '/course-overview' },
+      { text: 'Syllabus', link: '/index' },
       { text: 'Weeks', link: '/week01/' },
       { text: 'Resources', link: '/resources/lab-setup' },
     ],
