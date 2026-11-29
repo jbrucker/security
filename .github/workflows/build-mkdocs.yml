@@ -2,7 +2,7 @@ name: Build MkDocs site for subsequent deployment to Github Pages
 
 on:
   # push:
-  #   branches: [main]
+  #   branches: [main, master]
   workflow_call:
   workflow_dispatch:
 

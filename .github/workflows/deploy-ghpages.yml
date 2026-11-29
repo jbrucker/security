@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
   workflow_dispatch:
 
 permissions:
@@ -46,14 +46,15 @@ jobs:
           name: vitepress-site
           path: _site/vitepress
 
-      - name: Add landing page (top-level index page)
-        run: bash scripts/make-index.sh _site
+      - name: Add landing page
+        run: cp site-root/index.html _site/index.html
 
       - name: Show the assembled site layout
         run: find _site -maxdepth 2 | sort
 
-      - name: Configure site for Pages and Create upload
+      - name: Configure site for Pages
         uses: actions/configure-pages@v4
+
       - name: Package site documents
         uses: actions/upload-pages-artifact@v3
         with:
