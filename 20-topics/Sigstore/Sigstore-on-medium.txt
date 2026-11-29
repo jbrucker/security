@@ -1,0 +1,14 @@
+ACM Article "Sigstore: Software Signing for Everybody" (free PDF)
+
+https://dl.acm.org/doi/10.1145/3548606.3560596
+
+
+Sigstore December Round-up
+https://medium.com/sigstore/sigstore-december-roundup-7b5ebaac3442
+Adoption stores by Autodesk, Schenker, Verizon
+Links for Sigstore clients for Java, Python, and Rust
+
+
+Sigstore for Python
+https://pypi.org/project/sigstore/
+

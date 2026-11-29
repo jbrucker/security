@@ -1,0 +1,38 @@
+# Files to not commit to git
+# code and labs for assignments deployed via Github Classroom
+# they contain their own git repos
+code/
+# references is a separate repository
+references/
+# Special directories not to publish
+00-inbox/
+bin/
+env/
+.venv/
+Courses-and-Outlines/
+old/
+private/
+quiz/
+solution/
+__pycache__/
+# built by Jekyl
+_site/
+# built by MkDocs
+site/
+# used by VitePress
+node_modules/
+course/.vitepress/dist/
+course/.vitepress/cache/
+# special cases
+!.gitignore
+!.github/
+*.bak
+*.swp
+*.ctxt
+*.lock
+*.log
+.~lock*
+# .*
+header.md
+# this pattern might accidentally match some content
+*-solution*

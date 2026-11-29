@@ -1,0 +1,67 @@
+site_name: Demo Course
+site_description: Course materials
+# Set to your published URL (GitHub Pages: https://<user>.github.io/<repo>/)
+site_url: https://example.github.io/demo-mkdocs/
+docs_dir: course
+edit_uri: https://github.com/jbrucker/blob/master/course/
+
+theme:
+  name: material
+  homepage: about/course-description.md
+  features:
+    - navigation.instant     # SPA style client-side content loading
+    - navigation.tracking    # Update URL to match current page anchor
+    - navigation.top         # Add a "back to top" button on pages
+    - navigation.tabs        # Move top-level nav items to a horizontal bar
+    - navigation.footer      # Add previous/next links at page bottom
+    - content.code.copy      # Adds a "copy" button to code blocks
+    - search.suggest         # Improved search bar functionality
+
+# Override styles from theme
+extra_css:
+  - assets/extra.css
+
+markdown_extensions:
+  - admonition          # !!! tip "Tip Text" boxes
+  - attr_list
+  - def_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  # Collapsable blocks. ??? or ???+ first line, then indent the collapsable block
+  - pymdownx.details
+  # Tabbed alternative blocks.
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight       # Code syntax highlighting
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+# One entry per week. Reordering weeks = reordering this list.
+nav:
+  - Syllabus:                     course-overview.md
+  - Topics:
+    - Week 1: 
+      - Introduction:             week01/introduction.md
+      - Threat Model:             week01/threat-model.md
+    - "Week 2: Encryption":       week02/index.md
+  - Resources:
+    - Lab setup:                  resources/lab-setup.md
+  - About:                        about/course-description.md
+
+# Pages in the folders but deliberately not in nav (exercises, assignments)
+# are still built and linked from each week's page.
+# Paths beginning with / are anchored at docs_dir, otherwise they match at any depth
+not_in_nav: |
+  /week01/exercise.md
+  /week02/exercise.md
+  /week02/assignment.md
+
+# draft docs is for work that is still under development
+# draft docs are shown in "mkdocs serve" but not in "mkdocs build"
+draft_docs: |
+  drafts/

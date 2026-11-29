@@ -1,0 +1,4 @@
+https://codeql.github.com/
+
+Code Query language to find vulnerabilities.  
+Has a VS Code extension.

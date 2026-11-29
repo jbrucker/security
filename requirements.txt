@@ -1,0 +1,3 @@
+# For Mkdocs+Material. Mkdocs team warned that version 2 break Material theme.
+mkdocs-material>=9.5,<10
+mkdocs>=1.6,<2

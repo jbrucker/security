@@ -1,0 +1,16 @@
+{
+  "name": "security-course",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev":     "vitepress dev course",
+    "build":   "vitepress build course",
+    "preview": "vitepress preview course",
+    "clean": "/bin/rm -rf course/.vitepress/cache course/.vitepress/dist"
+  },
+  "devDependencies": {
+    "debug": "^4.4.3",
+    "mermaid": "^11.17.2",
+    "vitepress": "^1.6.3"
+  }
+}

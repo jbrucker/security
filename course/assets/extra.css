@@ -1,0 +1,16 @@
+/* spacing: compact: 1.5, comfortable: 1.7-1.8 */
+.md-typeset {
+  line-height: 1.4;
+}
+/* paragraph spacing only (recommended) */
+.md-typeset p {
+  line-height: 1.4;
+  margin-bottom: 0.5em;
+}
+.md-typeset hr {
+  border-width: 1px;
+  /* spacing around the horizontal rule */
+  /* margin: 1em 1em; */
+  color: gray;
+  background-color: gray;
+}

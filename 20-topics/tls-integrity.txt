@@ -1,0 +1,30 @@
+
+
+## Faked TLS Certificates
+
+All TLS CAs are fully trusted.
+
+Attacks:
+  - attacker compromises CA and can generate fake certificate for any server
+  - a government may pressure a CA to provide the gov't with a signing cert (so govt can create and sign anything)
+
+Scope:
+- Originally there were only a few CAs; small attack surface
+- Now, OS & browsers come with 100s of trusted CAs
+
+Examples:
+- In 2011, two CAs were compromised, issued fake certs for many domains
+    (google, yahoo, tor, ...), apparently used in Iran (?).
+    - Ref: https://en.wikipedia.org/wiki/DigiNotar
+    - Ref: https://en.wikipedia.org/wiki/Comodo_Group
+- In 2012, a CA inadvertently issued a root certificate valid for any domain.
+    - Ref: http://www.h-online.com/security/news/item/Trustwave-issued-a-man-in-the-middle-certificate-1429982.html
+- In 2024, Brazilian CA incorrectly issued certificate for google.com.
+    - Ref: https://bugzilla.mozilla.org/show_bug.cgi?id=1934361
+- Symantic had its CA cert revoked (not trusted) in 2018 after multiple incidents. It transferred its CA business to Digicert.
+    - Issuing certs that did not comply with standards
+    - Issued "test" certificates for domains it did not control
+
+Lesson: it may be reasonable to trust a few CAs, but not 100s.
+
+Evolution: "Perspectives" and multi-signed certs become standard

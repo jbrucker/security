@@ -1,0 +1,11 @@
+{
+  "[markdown]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "editor.wordWrap": "on"
+  },
+  "markdown.copyFiles.destination": {
+    "**/*.md": "assets/${documentBaseName}/"
+  }
+}
