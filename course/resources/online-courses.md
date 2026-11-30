@@ -10,6 +10,7 @@ title: Online Courses
     - [2024 Course Material](https://css.csail.mit.edu/6.566/2024/) mostly same as 2026
     - [2023 Course Material](https://css.csail.mit.edu/6.566/2023/) is substantially different
 
+3. [Professor Messer's CompTIA Security+ Course](https://www.professormesser.com/security-plus/sy0-501/sy0-501-training-course/) (SY0-501), paid online course. Has good reviews.
 
 
 [paruj-security-2025]: https://classroom.google.com/w/NzQ0MjM5MDY4MTUy/t/all

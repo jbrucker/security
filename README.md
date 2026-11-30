@@ -4,9 +4,11 @@ This repo contains course material for "*Computer Systems Security*" at Kasetsar
 
 For KU students, Github Classroom is the main access point for weekly syllabus and assignments.
 
-This site is intended for notes, supplements, and reading material.
+This site is intended for course development, not for student use.
 
-Formatted version of this site is on [Github Pages](https://jbrucker.github.io/security/).  I'm experimenting with 2 formatters:
+Formatted version of this site is on [Github Pages](https://jbrucker.github.io/security/).  
+
+I'm experimenting with 2 formatters:
 
 - [Mkdocs](https://jbrucker.github.io/security/mkdocs/) 
 - [VitePress](https://jbrucker.github.io/security/vitepress/)  
@@ -15,17 +17,17 @@ Formatted version of this site is on [Github Pages](https://jbrucker.github.io/s
 
 ## Course Content
 
-*These are my personal development notes*
+*These are my personal notes*
 
 1. Google Docs - linked to Google Classroom for this course
-2. Markdown-based formatters
+2. Markdown-based formatters for notes
     - Mkdocs
     - VitePress, formatting same as VS Code markdown
     - Quarto
-3. Diagrams in Markdown
+3. Diagrams
     - Mermaid. Extension for Mkdocs or VitePress. Builtin to Quarto.
     - Use VSCode "Markdown Preview Mermaid Support"
-4. Other graphics in Markdown
+4. Other Graphics in Markdown
     - **Draw.io Integration** (VS Code extension) create `something.drawio.vsg` visually in VS Code and include it in Markdown file `![](something.drawio.svg)`
     - **Excalidraw extension** same idea using Excalidraw
     - **Pasting Screenshots** drag a screenshot into a Markdown file. VS Code generates an insert link automatically.

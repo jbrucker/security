@@ -4,20 +4,20 @@ title: Introduction to Security
 
 ## What is Computer Security?
 
-> Measures and controls that ensure confidentiality, integrity, and availability of information system assets including hardware, software, firmware, and information being processed, stored, and communicated.
+> Measures and controls that ensure confidentiality, integrity, and availability of information system assets including hardware, software, firmware, and information being processed, stored, and communicated. [*even in the presence of an adversary*.]
 
-[NIST glossary][] doesn't clearly define it.
+The [NIST glossary][nist-glossary] defines "security" as:
+
+> A condition that results from the establishment and maintenance of protective measures that enable an enterprise to perform its mission or critical functions despite risks posed by threats to its use of information systems. Protective measures may involve a combination of deterrence, avoidance, prevention, detection, recovery, and correction that should form part of the enterprise's risk management approach.
 
 [nist-glossary]: https://csrc.nist.gov/glossary
-
-> Computer security refers to the protection of computer systems, networks, and data from unauthorized access, misuse, or damage. With the rapid growth of internet technologies, systems have become more vulnerable to cyber threats such as hacking, malware, and data breaches.
 
 
 ## Systematic Approach to Security
 
 You need to start with:
 
-- **Goal**: what the system is trying to achieve
+-  **Goal**: what the system is trying to achieve
    Security Goals are broadly:
    - Confidentiality: only authorized parties can access information. "Information" includes data and knowledge that an event or transaction occurred.
    - Integrity: data or system cannot be modified without authorization.
@@ -25,10 +25,15 @@ You need to start with:
 
 Then, to build a dependable system you need ([Anderson][Anderson], section 1.2):
 
-- **Policy**: rules to achieve your goal(s)
-    - May include *human components* such as "do not share your password with anyone"
-- **Mechanism**: tools, software & hardware used to implement your policy
-    - Examples: encryption, user accounts, passwords, OS enforced file access control, hardware enforced permissions
+-  **Policy**: rules and practices to achieve security goal(s)
+   - May include *human components* such as "do not share or disclose passwords"
+   - Rules cover information assets and, increasingly, physical assets
+
+- **Mechanism**: tools, software, hardware, training, etc., used to implement your policy
+    - Examples: encryption, access controls (based on user accounts or roles), passwords, hardware enforced permissions
+    - Security awareness, training, and testing of personnel
+       - Have you heard of [Hoxhunt](https://hoxhunt.com)?
+
 - **Assurances**:
 
 - **Incentive**:
