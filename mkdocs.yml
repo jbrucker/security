@@ -13,26 +13,49 @@ theme:
     - navigation.tracking    # Update URL to match current page anchor
     - navigation.top         # Add a "back to top" button on pages
     - navigation.tabs        # Move top-level nav items to a horizontal bar
-    - navigation.footer      # Add previous/next links at page bottom
+#   - navigation.footer      # Add previous/next links at page bottom
+    - navigation.indices     # Good: A document can be attached to a section
+#   - navigation.path        # Nav path shown at top of pages: A > B > C
+#   - navigation.expand      # Expand all collapsable subsections by default
+#   - navigation.sections    # top-level sections renders as groups on hi-res
     - content.code.copy      # Adds a "copy" button to code blocks
     - search.suggest         # Improved search bar functionality
+#   - toc.scroll             # TOC sidebar of current page scrolls to follow
+    - toc.integrate          # TOC integrated into nav sidebar, under page
+
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+
+# How to use navigation.indices
+# nav:
+#   - Section:
+#     - section/index.md     # default document, preferrably index.md
+#     - topic 1:  section/page1.md
+#     - topic 2:  section/page2.md
 
 # Override styles from theme
 extra_css:
   - assets/extra.css
 
 markdown_extensions:
-  - admonition          # !!! tip "Tip Text" boxes
+  - admonition               # !!! tip "Tip Text" boxes
   - attr_list
   - def_list
   - md_in_html
   - tables
   - toc:
       permalink: true
-  # Collapsable blocks. ??? or ???+ first line, then indent the collapsable block
+  # Collapsable blocks. ??? or ???+ first line, then indent the block
   - pymdownx.details
-  # Tabbed alternative blocks.
-  - pymdownx.tabbed:
+  - pymdownx.tabbed:         # Tabbed alternative blocks.
       alternate_style: true
   - pymdownx.highlight       # Code syntax highlighting
   - pymdownx.superfences:
@@ -43,17 +66,21 @@ markdown_extensions:
 
 # One entry per week. Reordering weeks = reordering this list.
 nav:
-  - Syllabus:                     index.md
   - Topics:
-    - Week 1: 
+    - index.md
+    - "Week 1: Security Concepts":
+      - week01/introduction.md
       - Introduction:             week01/introduction.md
       - Threat Model:             week01/threat-model.md
     - "Week 2: Encryption":       week02/index.md
   - Resources:
-    - Online Courses:             resources/online-coures.md
+    - resources/readings.md
+    - Online Courses and Videos:  resources/online-courses.md
     - Security Podcasts:          resources/podcasts.md
-    - Reading:                    resources/readings.md
+    - Tools (TBA):                resources/tools.md
   - About:                        about/course-description.md
+  - Playground:
+    - playground/index.md
 
 # Pages in the folders but deliberately not in nav (exercises, assignments)
 # are still built and linked from each week's page.

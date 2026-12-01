@@ -2,6 +2,8 @@
 title: Course Description
 --- 
 
+# Course Description
+
  Location                   | Description          
 :---------------------------|:---------------------
 Class Meeting               | CPE Room 607, Thursday 9:00 - 12:00, starts Jan 4.

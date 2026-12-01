@@ -1,4 +1,6 @@
-import { defineConfig } from 'vitepress'
+import { defineConfig } from 'vitepress';
+import { withSidebar } from 'vitepress-sidebar';
+
 // This causes errors. fastdom imports undefined module "default"
 // import { withMermaid } from 'vitepress-plugin-mermaid'
 
@@ -6,15 +8,15 @@ import { defineConfig } from 'vitepress'
 const weeks = [
   { text: 'Week 1: Introduction',          link: '/week01/' },
   { text: 'Week 2: Encryption',            link: '/week02/' },
-]
+];
 
-export default defineConfig({
-  title: 'Computer Systems Security',
+const vitePressConfig = {
+  title:       'Computer Systems Security',
   description: 'Course material for 219411/204437',
 
   // GitHub Pages serves at https://<user>.github.io/<repo>/
   // Set base to '/<repo>/' there. Use '/' for your own web server root.
-  //base: '/security-course/',
+  //base: '/security/',
   base: '/security/vitepress/',
   cleanUrls: true,
   lastUpdated: true,
@@ -38,21 +40,26 @@ export default defineConfig({
 
   themeConfig: {
     nav: [
-      { text: 'Syllabus', link: '/index' },
-      { text: 'Weeks', link: '/week01/' },
+      { text: 'Syllabus',  link: '/index' },
+      { text: 'Week 1',   link: '/week01/' },
       { text: 'Resources', link: '/resources/' },
+      { text: 'About',     link: '/about/course-description' },
     ],
-
-    sidebar: [
-      { text: 'Topics', items: weeks },
-      {
-        text: 'Resources',
-        items: [{ text: 'Lab setup', link: '/resources/lab-setup' }],
-      },
-    ],
-
     search: { provider: 'local', options: { detailedView: true } },
     outline: { level: [2, 3] },
     docFooter: { prev: false, next: false },
   },
-})
+};
+
+// Configuration of vitepress-sidebar extension
+const vitePressSidebarOptions = {
+  documentRootPath: '/course/',
+  collapsed: false,
+  capitalizeFirst: true,
+  sortMenusByFrontmatterOrder: true,
+  useTitleFromFrontMatter: true
+  // frontmatterTitleFieldName: 'navtitle' - alternative field to use in nav
+};
+
+export default defineConfig(
+        withSidebar(vitePressConfig, vitePressSidebarOptions) );

@@ -1,6 +1,15 @@
 ---
-title: Supplemental Reading
+title: Written References
 ---
+
+# Written References
+
+[Security Engineering, 3E](https://www.cl.cam.ac.uk/archive/rja14/book.html)
+
+- The standard foundation textbook for computer security.  It describes many aspects of security and explains why things fail.
+- The book is crowded with anecdotes and "stories" that can make it hard to focus on the topic.
+- *Free* online at the link above. Read online or download as PDF.
+- There are also [free videos](https://www.youtube.com/@securityengineering1350) by Prof. Anderson.
 
 [Intro to DNS Security](https://www.cloudflare.com/learning/dns/dns-security/) by Cloudflare.
 
@@ -13,16 +22,10 @@ TLS: **Let's Encrypt**: [Documentation](https://letsencrypt.org/docs/),
 [Getting Started](https://letsencrypt.org/getting-started/), and
 [Rate Limits](https://letsencrypt.org/docs/rate-limits/)
 
+**OWASP** - links to be added.
+- Extensive documentation and tools.
 
+Recommended Professional Curriculum for Cybersecurity
 
-
-OpenSSL - a standard library and collection of utilities for using SSL/TLS. You can use it to generate certificate signing requests (CSR), decode or encode data in different formats, and more.
-
-- After the HeartBleed attack (due to a bug in OpenSSL), an audit of the OpenSSL source code found it to be of poor quality.
-- Google and Amazon both developed their own alternative to OpenSSL that is much smaller.  In part, they did it by omitting a lot of experimental or non-essential code from OpenSSL.
-- [OpenSSL Cheat Sheet](docs/OpenSSL Cheat Sheet.pdf) 
-
-## Recommended Curriculum for Cybersecurity
-
-ACM & IEEE [Cybersecurity Curriculum](docs/Cybersecurity-Curricula-2017.pdf) - if you want to know what a security professional *should* know.
+- ACM & IEEE [Cybersecurity Curriculum](docs/Cybersecurity-Curricula-2017.pdf) - recommended background knowledge. Now old (2017).
 

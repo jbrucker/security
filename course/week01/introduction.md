@@ -13,6 +13,91 @@ The [NIST glossary][nist-glossary] defines "security" as:
 [nist-glossary]: https://csrc.nist.gov/glossary
 
 
+## Security Model
+
+A *computer system security model* is aconceptual framework
+to understand, implement, and evaluate the security of a system.
+In consists of:
+
+**Assets** - what needs to be protected
+
+**Threats** - anything that may compromize the system (the CIA triad)
+
+**Vulnerabilities** - weaknesses that may allow a threat to be exploited
+
+**Security Controls** - measures and policies to avoid and detect the threats
+
+**Security Objectives** - the security goals. Often categorized into C.I.A.
+
+## CIA Model for Security Objectives
+
+*Confidentiality*
+
+*Integrity*
+
+*Availability* and *Accessibility*
+
+## Threats Are Not Just Malicious Attacks
+
+Threat is any cause of harm to an asset or the system.
+
+This includes hackers, malware, theft by insiders, denial-of-service attacks.
+
+As well as: 
+
+- hardware failures
+- fire, flood, other natural disaster 
+- power outage 
+- network outage
+- human error
+
+## Security Controls
+
+Policies, mechanisms, and procedures to **prevent**, **detect**, or **respond** to a security incident.
+
+They can be classified by function:
+
+- Preventive: stop an attack from working
+- Detection: identify a security violation
+- Corrective: correct a security problem and restore normal operation
+- Deterrent: discourage an attempt to compromize security
+
+Examples for a single computer:
+
+- preventive: apply patches regularly and automatically
+- preventive: do not run any network services (web server, ssh daemon, ...)
+   - use "*Shields Up*" or scan with `nmap` to detect open ports
+   - command line: (TBA, I use `ifconfig -n -a --tcp`)
+- preventive: access control. Your login should not be part of Admin group. You should have a strong password and limit allowed retries.
+- preventive: run your computer's built-in hardware diagnostics. On some machines, you can get to this at boot time by pressing `F12`.
+- preventive: run surface analysis on your hard drive or SSD (`smartmontools` or GSmartControl)
+- preventive: perform regular disk backups.  You should have at least 2 backups and not stored in the same place.
+- preventive: use disk encryption, use file encryption for sensitive files
+- preventive: use a UPS if power is unreliable
+- detective: run a virus scan; use real-time malware detection with alerting
+- detective: SIEM tools for Linux monitor logs and events, changes to critical files, and can issue alerts
+- corrective: use anti-virus to remove malware (not guaranteed), use SpinRite to repair a disk
+- deterrent: computer shuts down after 5 failed password attempts
+
+
+## EXERCISE
+
+Context:  a **home network** consists of a router connected to your ISP and devices on the home network, mostly using wifi.  The home network includes a smart TV, A/C controlled from a Smartphone, CCTV cameras that can be viewed and controlled from a smartphone, as well as laptops and smartphones.
+
+1. Identify **assets**
+
+2. Identify **threats** including non-malicious threats
+
+3. Describe your **security objectives**
+
+4. Describe **security controls**
+
+   - preventive
+   - detective
+   - corrective
+   - deterrent
+
+
 ## Systematic Approach to Security
 
 You need to start with:
@@ -41,20 +126,5 @@ Then, to build a dependable system you need ([Anderson][Anderson], section 1.2):
 src: Ross, section 1.2
 
 
-To discover a good policy and mechanisms, first define the **Threat Model**.
-
-## Threat Model
-
-A Threat Model specifies
-- what needs to be protected
-- who or what may attack it
-- what the attacker is trying to achieve, e.g. steal information, destroy data, ransom
-- how the attacker could exploit the system. Security weaknesses & design choices that may be exploited.
-- what attacks are *out of scope*
-- measures to implement in order to reduce risk
-
-Insight from MIT: 
-> Use a layered approach to security.
-> In a layered approach to security, "*a mechanism at one layer can be a policy of the next layer down*".
-
+To discover a good policy and mechanisms, first define the [Threat Model](./threat-model.md)
 
