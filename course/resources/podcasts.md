@@ -2,9 +2,7 @@
 title: Security Podcasts
 ---
 
-# Security Podcasts
-
-I listen to [Security Now][] and used to listen to [Secure Developer][] and [SANS Internet Stormcast][]. 
+I listen to [Security Now][] and used to listen to [Secure Developer][], [SANS Internet Stormcast][], and [Malicious Life][]. 
 
 Use a podcast app and subscribe to what you're interested in.
 
@@ -21,9 +19,11 @@ Use a podcast app and subscribe to what you're interested in.
     - Web site has show notes (html page) with links for topics covered
     - Security challenges with prizes
 
+- [Malicious Life][] each episode tells a story of a major cyber event in detail.  There are episodes on Stuxnet, The Equation Group, and Cryto Wars. Sponsored by cybersecurity firm Cybereason, but content is independent.  Entertaining and educational!
+
 ## Best Cybersecurity Podcasts?
 
-Best Cybersecurity podcasts, according to 3 sources.  I omitted a few that are more oriented toward managers and less technical.
+Best Cybersecurity podcasts (left column), according to 3 sources (shown on top row).  I omitted a few that are more oriented toward managers and less technical.
 
 | Podcast Name         | Security Planet | Transmit Security |  Cybernews |
 |:---------------------|:---------------:|:---------------:|:--------:|
@@ -42,3 +42,4 @@ Best Cybersecurity podcasts, according to 3 sources.  I omitted a few that are m
 [Secure Developer]: https://www.heavybit.com/library/podcasts/the-secure-developer
 [Security Now]: https://twit.tv/shows/security-now
 [SANS Internet Stormcast]: https://isc.sans.edu/podcast.html
+[Malicious Life]: https://www.cyberpodcasts.org/en/podcasts/malicious-life

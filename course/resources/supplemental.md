@@ -2,8 +2,6 @@
 title: Supplemental and Specialized Learning
 ---
 
-# Supplemental and Specialized Learning
-
 *Recommended by ChatGPT.*
 
 ### Specialized Reading (Beyond this Course)

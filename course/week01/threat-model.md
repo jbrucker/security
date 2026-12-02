@@ -1,4 +1,6 @@
-# Threat Model
+---
+title: Threat Model
+---
 
 A **Threat Model** specifies
 
@@ -12,6 +14,6 @@ A **Threat Model** specifies
 Insight from MIT: 
 
 > Use a layered approach to security.
-> In a layered approach to security, "*a mechanism at one layer can be a policy of the next layer down*".
+> In a layered approach "*a mechanism at one layer can be a policy of the next layer down*".
 
 

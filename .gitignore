@@ -21,8 +21,9 @@ _site/
 site/
 # used by VitePress
 node_modules/
-course/.vitepress/dist/
-course/.vitepress/cache/
+# matches .vitepress/dist/ and .vitepress/cache/
+**/dist/
+**/cache/
 # special cases
 !.gitignore
 !.github/

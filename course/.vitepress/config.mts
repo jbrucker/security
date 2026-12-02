@@ -34,7 +34,25 @@ const vitePressConfig = {
           return `<Mermaid code="${encodeURIComponent(token.content)}" />`
         }
         return fence(tokens, idx, options, env, self)
-      }
+      };
+      // Insert front matter `title:` as an H1 if the page has no H1 of its own
+      md.core.ruler.after('inline', 'frontmatter-title-h1', (state) => {
+        const fm = state.env.frontmatter;
+        if (!fm?.title || fm.layout === 'home') return;
+        if (state.tokens.some((t) => t.type === 'heading_open' && t.tag === 'h1')) return;
+
+        const open = new state.Token('heading_open', 'h1', 1);
+        open.markup = '#';
+        const inline = new state.Token('inline', '', 0);
+        inline.content = fm.title;
+        const text = new state.Token('text', '', 0);
+        text.content = fm.title;
+        inline.children = [text];
+        const close = new state.Token('heading_close', 'h1', -1);
+        close.markup = '#';
+
+        state.tokens.unshift(open, inline, close);
+      })
     },
   },
 

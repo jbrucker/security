@@ -2,8 +2,6 @@
 title: Written References
 ---
 
-# Written References
-
 [Security Engineering, 3E](https://www.cl.cam.ac.uk/archive/rja14/book.html)
 
 - The standard foundation textbook for computer security.  It describes many aspects of security and explains why things fail.

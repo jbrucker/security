@@ -8,20 +8,25 @@ title: Introduction to Security
 
 The [NIST glossary][nist-glossary] defines "security" as:
 
-> A condition that results from the establishment and maintenance of protective measures that enable an enterprise to perform its mission or critical functions despite risks posed by threats to its use of information systems. Protective measures may involve a combination of deterrence, avoidance, prevention, detection, recovery, and correction that should form part of the enterprise's risk management approach.
+> A condition that results from the establishment and maintenance of protective measures that enable an enterprise to perform critical functions despite threats to its use of information systems. Protective measures may involve a combination of deterrence, avoidance, prevention, detection, recovery, and correction that should form part of the enterprise's risk management approach.
 
 [nist-glossary]: https://csrc.nist.gov/glossary
 
 
 ## Security Model
 
-A *computer system security model* is aconceptual framework
+A *computer system security model* is a [conceptual] framework
 to understand, implement, and evaluate the security of a system.
-In consists of:
 
-**Assets** - what needs to be protected
+A useful security model answers these questions:
 
-**Threats** - anything that may compromize the system (the CIA triad)
+1. What needs to be protected? (Assets)
+2. Against whom or what? (Threats and Adversaries)
+3. What weaknesses or attack vectors allow a threat to be exploited? (Vulnerabilities)
+4. What properties should be maintained? (security goals)
+5. What policies and mechanisms enforce them? (policies and controls)
+
+
 
 **Vulnerabilities** - weaknesses that may allow a threat to be exploited
 
@@ -29,19 +34,27 @@ In consists of:
 
 **Security Objectives** - the security goals. Often categorized into C.I.A.
 
-## CIA Model for Security Objectives
+## Assets
 
-*Confidentiality*
+May be information, data, or physical assets. *Reputation* is an asset, too.
 
-*Integrity*
+## Threats, Vulnerabilities, and Risk
 
-*Availability* and *Accessibility*
+**Threats** are anything that may compromize the system, even non-malicious.  Hardware failures, power or communication failure are threats.
 
-## Threats Are Not Just Malicious Attacks
+**Vulnerability** is any weakness that allows a threat to be exploited. Software bugs, weak authentication, social engineering, weak or mis-configuration.
 
-Threat is any cause of harm to an asset or the system.
+**Risks** the likelihood and impact of successfully exploiting a vulnerability.  
+*Impacts* include loss of money, loss of property, business interruption, damage to equipment, and others.
 
-This includes hackers, malware, theft by insiders, denial-of-service attacks.
+## Threat Model
+
+Covered separately: [Threat Model](./threat-model.md)
+
+*Threats Are Not Just Malicious Attacks*.
+
+Threat is any cause of harm to an asset or the system,
+including hackers, malware, theft by insiders, denial-of-service attacks.
 
 As well as: 
 
@@ -50,6 +63,35 @@ As well as:
 - power outage 
 - network outage
 - human error
+
+## Security Goals and the CIA Model
+
+The 
+
+*Confidentiality*
+
+*Integrity*
+
+*Availability* and *Accessibility*
+
+
+## Security Policy 
+
+> [!NOTE] What is Policy?
+>
+> Policy is a [deliberate] set of guidelines to guide decisions and achieve rational outcomes. A policy is a statement of intent and is implemented as a procedure or protocol. [Wikipedia]
+
+According to Ross Anderson:
+
+> "*A *security policy* is a document that expresses clearly and concisely what the prtectoin mechanisms are to achieve".
+
+- Driven by: threats (threat model)
+- Affects: design & implrementation of security mechanisms
+
+Example: a statement about which users may access which data.
+
+Exercise: 1. what is the threat model. 2. what are the security mechanisms for this policy.
+
 
 ## Security Controls
 
@@ -98,9 +140,11 @@ Context:  a **home network** consists of a router connected to your ISP and devi
    - deterrent
 
 
-## Systematic Approach to Security
+## A Systematic Approach to Security
 
-You need to start with:
+Ross Anderson, professor and security expert, recommends this approach. [Anderson, section 1.2][anderson]
+
+Start with:
 
 -  **Goal**: what the system is trying to achieve
    Security Goals are broadly:
@@ -108,9 +152,9 @@ You need to start with:
    - Integrity: data or system cannot be modified without authorization.
    - Availability: system can function even in the presence of an adversary
 
-Then, to build a dependable system you need ([Anderson][Anderson], section 1.2):
+Then, to build a dependable system you need:
 
--  **Policy**: rules and practices to achieve security goal(s)
+-  **Security Policy**: rules and practices to achieve security goal(s)
    - May include *human components* such as "do not share or disclose passwords"
    - Rules cover information assets and, increasingly, physical assets
 
@@ -119,12 +163,10 @@ Then, to build a dependable system you need ([Anderson][Anderson], section 1.2):
     - Security awareness, training, and testing of personnel
        - Have you heard of [Hoxhunt](https://hoxhunt.com)?
 
-- **Assurances**:
-
 - **Incentive**:
+   the motive that people guarding and maintaining the system have to do their job properly; and the motive that the attackers have to try to defeat your policy.
 
-src: Ross, section 1.2
-
+- **Assurances**:  how reliable are the mechanisms you apply? As well as evidence that the mechanisms are working and policy is being followed.
 
 To discover a good policy and mechanisms, first define the [Threat Model](./threat-model.md)
 

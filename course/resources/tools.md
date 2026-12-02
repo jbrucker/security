@@ -2,8 +2,6 @@
 title: Security Tools
 ---
 
-# Security Tools
-
 ## Online TLS Testing
 
 - [SSL Labs](https://www.ssllabs.com/ssltest/) the most famous tool, will probe and rate your web site for TLS security.

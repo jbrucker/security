@@ -1,4 +1,6 @@
-# 219411/204437 Computer Systems Security
+---
+title: Computer Systems Security
+---
 
 ## Class Meetings
 
