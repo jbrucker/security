@@ -435,11 +435,11 @@ But cgroups are not what prevent the Gofer from, for example, making a privilege
 That's the job of capabilities, namespaces, and seccomp. ([GitHub][8])
 
 
-[1]: https://github.com/google/gvisor/blob/master/runsc/cmd/gofer.go?utm_source=chatgpt.com "gvisor/runsc/cmd/gofer.go at master · google/gvisor · GitHub"
-[2]: https://gvisor.dev/blog/2023/06/27/directfs/?utm_source=chatgpt.com "Faster filesystem access with Directfs - gVisor"
-[3]: https://github.com/google/gvisor/blob/master/runsc/fsgofer/filter/filter.go?utm_source=chatgpt.com "gvisor/runsc/fsgofer/filter/filter.go at master · google/gvisor · GitHub"
-[4]: https://gvisor.dev/docs/architecture_guide/security/?utm_source=chatgpt.com "Security Model - gVisor"
-[5]: https://gvisor.dev/docs/user_guide/filesystem/?utm_source=chatgpt.com "Filesystem - gVisor"
-[6]: https://github.com/google/gvisor/blob/master/g3doc/architecture_guide/intro_to_gvisor.md?utm_source=chatgpt.com "gvisor/g3doc/architecture_guide/intro_to_gvisor.md at master · google/gvisor · GitHub"
-[7]: https://gvisor.dev/docs/user_guide/systemd/?utm_source=chatgpt.com "Systemd cgroup driver - gVisor"
-[8]: https://github.com/google/gvisor/blob/master/g3doc/architecture_guide/intro_to_gvisor.md?utm_source=chatgpt.com "gvisor/g3doc/architecture_guide/intro_to_gvisor.md at master · google/gvisor · GitHub"
+[1]: https://github.com/google/gvisor/blob/master/runsc/cmd/gofer.go "gvisor/runsc/cmd/gofer.go at master · google/gvisor · GitHub"
+[2]: https://gvisor.dev/blog/2023/06/27/directfs/ "Faster filesystem access with Directfs - gVisor"
+[3]: https://github.com/google/gvisor/blob/master/runsc/fsgofer/filter/filter.go "gvisor/runsc/fsgofer/filter/filter.go at master · google/gvisor · GitHub"
+[4]: https://gvisor.dev/docs/architecture_guide/security/ "Security Model - gVisor"
+[5]: https://gvisor.dev/docs/user_guide/filesystem/ "Filesystem - gVisor"
+[6]: https://github.com/google/gvisor/blob/master/g3doc/architecture_guide/intro_to_gvisor.md "gvisor/g3doc/architecture_guide/intro_to_gvisor.md at master · google/gvisor · GitHub"
+[7]: https://gvisor.dev/docs/user_guide/systemd/ "Systemd cgroup driver - gVisor"
+[8]: https://github.com/google/gvisor/blob/master/g3doc/architecture_guide/intro_to_gvisor.md "gvisor/g3doc/architecture_guide/intro_to_gvisor.md at master · google/gvisor · GitHub"

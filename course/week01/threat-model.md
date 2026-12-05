@@ -127,7 +127,7 @@ STRIDE helps ensure that the analysis considers several different classes of sec
 
 **Important limitation:** STRIDE is a threat-identification aid, not a complete threat-modeling process. It does not by itself establish the likelihood, business impact, or priority of identified threats.
 
-Source: [Microsoft — Secure by Design](https://www.microsoft.com/en-us/securityengineering/sdl/practices/secure-by-design?utm_source=chatgpt.com); [OWASP — Threat Modeling Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html?utm_source=chatgpt.com).
+Source: [Microsoft — Secure by Design](https://www.microsoft.com/en-us/securityengineering/sdl/practices/secure-by-design); [OWASP — Threat Modeling Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html).
 
 # **2. PASTA**
 
@@ -165,7 +165,7 @@ For example, consider an online banking application:
 
 PASTA is particularly useful when an organization wants to understand not merely whether a technical threat exists, but also whether it represents a significant business risk.
 
-Source: [GitLab — Threat Modeling and PASTA](https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/threat-modeling/?utm_source=chatgpt.com); [PASTA stages and threat-modeling techniques](https://publications.lib.chalmers.se/records/fulltext/247979/247979.pdf?utm_source=chatgpt.com#page=58).
+Source: [GitLab — Threat Modeling and PASTA](https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/threat-modeling/); [PASTA stages and threat-modeling techniques](https://publications.lib.chalmers.se/records/fulltext/247979/247979.pdf#page=58).
 
 # **3. Attack Trees**
 
@@ -259,7 +259,7 @@ The two can be used together. For example, a system might have adequate authenti
 
 LINDDUN is therefore particularly useful when designing systems that process personal information.
 
-Sources: [LINDDUN — Privacy Threat Types](https://linddun.org/threat-types/?utm_source=chatgpt.com); [OWASP — LINDDUN GO](https://devguide.owasp.org/en/04-design/01-threat-modeling/05-linddun-go/?utm_source=chatgpt.com).
+Sources: [LINDDUN — Privacy Threat Types](https://linddun.org/threat-types/); [OWASP — LINDDUN GO](https://devguide.owasp.org/en/04-design/01-threat-modeling/05-linddun-go/).
 
 # **5. MITRE ATT&CK**
 
@@ -326,7 +326,7 @@ It can therefore support threat modeling, but it does not prescribe a complete p
 
 MITRE explicitly describes ATT&CK as a knowledge base that provides a foundation for developing specific threat models and methodologies.
 
-Sources: [MITRE — Getting Started with ATT&CK](https://attack.mitre.org/resources/enterprise-introduction/?utm_source=chatgpt.com); [MITRE — ATT&CK FAQ](https://attack.mitre.org/resources/faq/?utm_source=chatgpt.com).
+Sources: [MITRE — Getting Started with ATT&CK](https://attack.mitre.org/resources/enterprise-introduction/); [MITRE — ATT&CK FAQ](https://attack.mitre.org/resources/faq/).
 
 # **6. Summary and comparison**
 
@@ -382,10 +382,10 @@ Evaluate threats, impacts and mitigations
 
 For a learner, I would particularly recommend these sources:
 
-1. [OWASP Threat Modeling Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html?utm_source=chatgpt.com) — a useful introduction to the threat-modeling process and the distinctions between techniques.
-2. [Microsoft Secure by Design](https://www.microsoft.com/en-us/securityengineering/sdl/practices/secure-by-design?utm_source=chatgpt.com) — practical explanation of STRIDE.
-3. [GitLab Threat Modeling](https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/threat-modeling/?utm_source=chatgpt.com) — practical explanation of PASTA and its seven stages.
-4. [LINDDUN official website](https://linddun.org/threat-types/?utm_source=chatgpt.com) — privacy threat categories and examples.
-5. [MITRE ATT&CK Getting Started](https://attack.mitre.org/resources/enterprise-introduction/?utm_source=chatgpt.com) — the original source for understanding ATT&CK.
+1. [OWASP Threat Modeling Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html) — a useful introduction to the threat-modeling process and the distinctions between techniques.
+2. [Microsoft Secure by Design](https://www.microsoft.com/en-us/securityengineering/sdl/practices/secure-by-design) — practical explanation of STRIDE.
+3. [GitLab Threat Modeling](https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/threat-modeling/) — practical explanation of PASTA and its seven stages.
+4. [LINDDUN official website](https://linddun.org/threat-types/) — privacy threat categories and examples.
+5. [MITRE ATT&CK Getting Started](https://attack.mitre.org/resources/enterprise-introduction/) — the original source for understanding ATT&CK.
 
 **One final point:** In cybersecurity literature, the terms *methodology*, *framework*, *model*, *technique*, and *knowledge base* are sometimes used rather loosely. The classification above describes what each actually does, rather than relying solely on how a particular author labels it. That is the more useful distinction when learning threat modeling.
