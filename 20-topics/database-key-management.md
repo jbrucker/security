@@ -244,10 +244,10 @@ This arrangement also makes **key rotation** much easier. You can replace a KEK 
 
 So your intuition is essentially correct: **the ultimate root of trust is normally hardware-protected, and the system builds a hierarchy downward from that root rather than distributing the master key to every database server.**
 
-[1]: https://docs.aws.amazon.com/kms/latest/cryptographic-details/crypto-primitives.html?utm_source=chatgpt.com "Cryptographic primitives - AWS Key Management Service"
-[2]: https://docs.aws.amazon.com/kms/latest/developerguide/data-protection.html?utm_source=chatgpt.com "Data protection in AWS Key Management Service - AWS Key Management Service"
-[3]: https://docs.aws.amazon.com/prescriptive-guidance/latest/aws-kms-best-practices/about-kms-keys.html?utm_source=chatgpt.com "About AWS KMS keys - AWS Prescriptive Guidance"
-[4]: https://docs.aws.amazon.com/kms/latest/developerguide/data-keys.html?utm_source=chatgpt.com "Generate data keys - AWS Key Management Service"
-[5]: https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/key-controls?utm_source=chatgpt.com "Key management controls | Microsoft Learn"
-[6]: https://docs.aws.amazon.com/kms/latest/developerguide/kms-cryptography.html?utm_source=chatgpt.com "AWS KMS cryptography essentials - AWS Key Management Service"
+[1]: https://docs.aws.amazon.com/kms/latest/cryptographic-details/crypto-primitives.html "Cryptographic primitives - AWS Key Management Service"
+[2]: https://docs.aws.amazon.com/kms/latest/developerguide/data-protection.html "Data protection in AWS Key Management Service - AWS Key Management Service"
+[3]: https://docs.aws.amazon.com/prescriptive-guidance/latest/aws-kms-best-practices/about-kms-keys.html "About AWS KMS keys - AWS Prescriptive Guidance"
+[4]: https://docs.aws.amazon.com/kms/latest/developerguide/data-keys.html "Generate data keys - AWS Key Management Service"
+[5]: https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/key-controls "Key management controls | Microsoft Learn"
+[6]: https://docs.aws.amazon.com/kms/latest/developerguide/kms-cryptography.html "AWS KMS cryptography essentials - AWS Key Management Service"
 

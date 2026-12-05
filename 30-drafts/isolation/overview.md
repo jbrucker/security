@@ -110,12 +110,12 @@ The OCI standard means that a *high-level container platform does not have to di
 Docker itself provides several security mechanisms by default. For example, its default seccomp profile restricts the system calls available to containers, and Docker can use AppArmor profiles. ([Docker Documentation][5]) Docker also supports **rootless mode**, in which both the Docker daemon and containers run without root privileges. ([Docker Documentation][6])
 
 
-[1]: https://specs.opencontainers.org/image-spec/?utm_source=chatgpt.com "The OpenContainers Image Spec"
-[2]: https://specs.opencontainers.org/runtime-spec/?utm_source=chatgpt.com "The OpenContainers Runtime Spec"
-[3]: https://opencontainers.org/about/overview/?utm_source=chatgpt.com "About the Open Container Initiative - Open Container Initiative"
-[4]: https://opencontainers.org/posts/blog/2025-11-04-oci-runtime-spec-v1-3/?utm_source=chatgpt.com "OCI Runtime Spec v1.3 - Open Container Initiative"
-[5]: https://docs.docker.com/engine/security/seccomp/?utm_source=chatgpt.com "Seccomp security profiles for Docker | Docker Docs"
-[6]: https://docs.docker.com/engine/security/rootless/?utm_source=chatgpt.com "Rootless mode | Docker Docs"
+[1]: https://specs.opencontainers.org/image-spec/ "The OpenContainers Image Spec"
+[2]: https://specs.opencontainers.org/runtime-spec/ "The OpenContainers Runtime Spec"
+[3]: https://opencontainers.org/about/overview/ "About the Open Container Initiative - Open Container Initiative"
+[4]: https://opencontainers.org/posts/blog/2025-11-04-oci-runtime-spec-v1-3/ "OCI Runtime Spec v1.3 - Open Container Initiative"
+[5]: https://docs.docker.com/engine/security/seccomp/ "Seccomp security profiles for Docker | Docker Docs"
+[6]: https://docs.docker.com/engine/security/rootless/ "Rootless mode | Docker Docs"
 
 
 

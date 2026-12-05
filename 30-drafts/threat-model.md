@@ -183,7 +183,7 @@ Several established methods help organize this analysis.
 
 ### **STRIDE**
 
-[Microsoft STRIDE threat modeling](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats?utm_source=chatgpt.com)
+[Microsoft STRIDE threat modeling](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats)
 
 STRIDE is a threat-classification framework. It identifies six categories:
 

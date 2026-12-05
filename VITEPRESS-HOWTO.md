@@ -27,7 +27,7 @@ definition of the course organization, and generating the navigation from it.
 
 That avoids maintaining two separate representations of the same structure.
 
-## **1. Mapping my preferred MkDocs features to VitePress**
+## 1. Mapping my preferred MkDocs features to VitePress
 
 | Desired feature                        | VitePress approach                 |
 | -------------------------------------- | ---------------------------------- |
@@ -41,7 +41,7 @@ That avoids maintaining two separate representations of the same structure.
 The first four are supported by VitePress's standard configuration.
 The last two require some customization.
 
-## **2. Make the directory structure generate the sidebar**
+## 2. Make the directory structure generate the sidebar
 
 There is a third-party package specifically for this purpose:
 
