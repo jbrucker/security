@@ -146,6 +146,13 @@ Sources:
 - [PASTA stages and threat-modeling techniques](https://publications.lib.chalmers.se/records/fulltext/247979/247979.pdf#page=58)
 - [PASTA stages explained on GitLab](https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/threat-modeling/#pasta-stages).
 
+Video:
+
+- Threat Modeling with PASTA <https://www.youtube.com/watch?v=hHIgW8ZUi4A>, OWASP seminar
+- PASTA for Cybersecurity (OWASP 2020) <https://www.youtube.com/watch?v=8k-I3vn8C2A>
+- Threat Modeling Toolkit <https://www.youtube.com/watch?v=KGy_KCRUGd4>
+- OWASP Threat Dragon? 
+
 https://gitlab.com/gitlab-com/gl-security/security-research/gitlab-standalone-instance
 
 ## How GitLab Does Threat Modeling
