@@ -4,12 +4,6 @@ import { withSidebar } from 'vitepress-sidebar';
 // This causes errors. fastdom imports undefined module "default"
 // import { withMermaid } from 'vitepress-plugin-mermaid'
 
-// Add one entry per week. Reordering weeks = reordering this list.
-const weeks = [
-  { text: 'Week 1: Introduction',          link: '/week01/' },
-  { text: 'Week 2: Encryption',            link: '/week02/' },
-];
-
 const vitePressConfig = {
   title:       'Computer Systems Security',
   description: 'Course material for 219411/204437',
@@ -75,9 +69,17 @@ const vitePressSidebarOptions = {
   collapsed: false,
   capitalizeFirst: true,
   sortMenusByFrontmatterOrder: true,
-  useTitleFromFrontMatter: true
-  // frontmatterTitleFieldName: 'navtitle' - alternative field to use in nav
+  useTitleFromFrontmatter: true,
+  excludeFilesByFrontMatterFieldName: 'exclude',
+  //frontmatterTitleFieldName: 'navtitle',  // alternative field to use in nav
+  // Glob pattern to exclude files from nav
+  excludeByGlobPattern: [
+    'draft/',
+    'README.md',
+    '**-solution.md'
+  ]
 };
+
 
 export default defineConfig(
         withSidebar(vitePressConfig, vitePressSidebarOptions) );

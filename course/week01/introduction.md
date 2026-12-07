@@ -1,5 +1,6 @@
 ---
-title: Introduction to Security
+title: Intro to Security and Security Models
+order: 1
 ---
 
 ## What is Computer Security?
@@ -21,7 +22,8 @@ A useful security model answers these questions:
 
 1. What needs to be protected? (Assets)
 2. Against whom or what? (Threats and Adversaries)
-3. What weaknesses or attack vectors allow a threat to be exploited? (Vulnerabilities)
+3. What weaknesses allow a threat to be exploited? (Vulnerabilities)
+    - Also called *Attack Vectors*
 4. What properties should be maintained? (security goals)
 5. What policies and mechanisms enforce them? (policy and controls)
 
@@ -31,7 +33,7 @@ A useful security model answers these questions:
 
 ### Assets
 
-May be information, data, or physical assets. *Reputation* is an asset, too.
+Information, data, and physical assets. *Reputation* is an asset, too.
 
 ### Threats, Vulnerabilities, and Risk
 
@@ -39,7 +41,7 @@ May be information, data, or physical assets. *Reputation* is an asset, too.
 
 - Ransomware attack that encrypts data and demands a payment
 - DoS attack to make system unassessible
-- Hardware failures, such as mass storage devices
+- Hardware failures, such as disk failure
 - Power or communication failure
 
 **Vulnerability** is any weakness that allows a threat to be exploited.
