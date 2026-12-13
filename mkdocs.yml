@@ -2,6 +2,7 @@ site_name: Computer Systems Security
 site_description: Course materials
 # Set to your published URL (GitHub Pages: https://<user>.github.io/<repo>/)
 site_url: https://jbrucker.github.io/security/mkdocs/
+repo_url: https://github.com/jbrucker/security/
 docs_dir: course
 edit_uri: https://github.com/jbrucker/security/blob/master/course/
 
@@ -71,6 +72,7 @@ nav:
     - "Week 1: Security Concepts":
       - Introduction:             week01/introduction.md
       - Threat Model:             week01/threat-model.md
+      - Threat Modeling Tools:    week01/threat-model-tools.md
     - "Week 2: Encryption":       week02/index.md
   - Resources:
     - resources/readings.md

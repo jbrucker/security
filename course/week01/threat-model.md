@@ -3,18 +3,21 @@ title: Threat Model
 order: 2
 ---
 
-A **Threat Model** specifies
 
-- what needs to be protected
+A **threat model** specifies what threats (attacks) a system must withstand and how to implement them.  
+It includes
+
+- the goal, including what needs to be protected
 - who or what may attack it
 - attacker's goal: what the attacker is trying to achieve, e.g. steal information, destroy data, ransom, disable service
 - attacker's capabilities: how the attacker could exploit the system. Security weaknesses & design choices that may be exploited.
 - what threats are *out of scope*
-- measures to implement in order to reduce risk
+- measures to implement to prevent or thwart attacks and reduce risk
 
 There is overlap between a *security model* and a *threat model*, but their purpose is different.
 
-A **threat model** focuses on identifying the threats (attacks) the system must withstand and how to implement them.  A **security model** focuses on the desired level of security, policies, mechanisms, and assurances.
+A **threat model** focuses on the threats (attacks) a system must withstand  
+A **security model** focuses on the desired level of security, policies, mechanisms, and assurances.
 
 
 | Aspect          | Security Model                           | Threat Model                                                 |
@@ -22,18 +25,26 @@ A **threat model** focuses on identifying the threats (attacks) the system must 
 | Refers to       | Assets to be protected                   | Assets to be protected                                       |
 | Primary Concern | What security requirements are expected? | What failures or attacks may occur?                          |
 | Perspective     | How security *should* work (defensive)   | How security could fail (adversarial)                        |
-| Content         | Goals, policies, mechanisms, auditing    | Adversary capabilities, attack surface, threats, mitigations |
+| Content         | Goals, policies, mechanisms, auditing    | Adversary capabilities, attack surface, threats, alerts, mitigations |
 | Nature          | Somewhat format, well documented, stable | Semi-formal, continually evolving, very dynamic              |
 | Failure         | Policy is wrong or incomplete            | Attacker overcomes migitations; unforeseen attack vector     |
 
+> [!NOTE] A 4-question approach to threat modeling is:
+>
+> - **Describe**: What are we building?
+> - **Identify Threats**: What might go wrong?
+> - **Mitigation**: What are we going to do about it?
+> - **Evaluate**: Did we do a good enough job? (*analysis and review*)
+
 ### Threats
 
-*Threats Are Not Just Malicious Attacks*.
+> [!NOTE] Threat
+> A **threat** is any undesired event.  *Not only malicious attacks.*
 
-Threat is any cause of harm to an asset or the system,
-including hackers, malware, theft by insiders, denial-of-service attacks.
+Threat is any potential cause of harm to an asset or the system,
+including hackers, malware, theft by insiders, denial-of-service attacks, or failures.
 
-Other threats are:
+Non-malicious threats are:
 
 - hardware failures
 - fire, flood, other natural disaster
@@ -43,35 +54,60 @@ Other threats are:
 
 ### Parts of a Threat Model
 
+- **Goal**
 - **Assets to Protect**: Information, services, infrastructure, credentials
-- **Threat actors**: Criminals, insiders, competitors, nation-state actors
+- **Threat actors and their capabilities**: Criminals, insiders, competitors, nation-state actors
 - **Attack surfaces**: Network interfaces, applications, APIs, physical access
-- **Vulnerabilities**: Weaknesses that could be exploited.
-- **Attack scenarios**: Ways an attacker might compromise the system.
-- **Mitigations**: Measures to reduce the likelihood or impact of attacks.
+- **Vulnerabilities**: Weaknesses that could be exploited
+- **Attack scenarios**: Ways an attacker might compromise the system
+- **Mitigations**: Measures to reduce the likelihood or impact of attacks
+
+---
+
+### Threats, Vulnerabilities, and Risk
+
+**Threats** are anything that may compromize the system, even non-malicious.  
+
+- Ransomware attack that encrypts data and demands a payment
+- DoS attack to make system unassessible
+- Hardware failures, such as disk failure
+- Power or communication failure
+
+**Vulnerability** is any weakness that allows a threat to be exploited.
+
+- Software bugs
+- Weak authentication
+- Social engineering
+- Weak configuration or mis-configuration
+
+**Risks** the likelihood and impact of successfully exploiting a vulnerability.  
+*Impact* includes loss of money, loss of property, business interruption, damage to equipment, and others.
+
+- Theft of bank's customer data has a *severe impact*. 1) Legal penalties, 2) Loss of customers, 3) Loss of reputation, 4) possible business interruption.
+- Theft of data from your PC probably has not much *impact*.
+    - A serious impact would be if hacker could decrypt your password manager data, passkey data, or access crypto-currency wallet.
+
 
 ---
 
 ## Threat Modeling Frameworks, Tools, and Knowledge Base
 
-Some of the most popular ones are, along with their primary use:
+Some of the most popular ones and their primary use:
 
-| Name         | Classification                    | Primary purpose                                     |
+| Name         | Classification                    | Purpose                                     |
 | ------------ | --------------------------------- | --------------------------------------------------- |
 | STRIDE       | Threat identification framework   | Identify & categorize potential security threats    |
 | PASTA        | Threat-modeling methodology       | Structure the overall process of threat analysis    |
 | Attack Trees | Threat analysis technique         | Explore possible attack paths in detail             |
-| LINDDUN      | Privacy threat-modeling framework | Identify and analyze privacy threats                |
+| LINDDUN      | Privacy threat modeling framework | Identify and analyze privacy threats                |
 | MITRE ATT&CK | Adversary behavior knowledge base | Knowledge-base of observed tactics and techniques   |
 
 Other models are *Cyber kill chain* and *Unified kill chain* to understand threat lifecycles,
-and *DREAD* for risk analysis. 
+and *DREAD* for risk analysis.
 
 ## STRIDE
 
-Threat classification framework created by Microsoft.
-
-STRIDE is a framework for systematically identifying security threats by considering six categories of possible security violations.
+STRIDE is a framework for identifying security threats by considering six categories of possible security violations. It was created by Microsoft.
 
 The acronym represents:
 
@@ -104,23 +140,23 @@ Example: a web application communicating with a database:
 - Could an ordinary user obtain database administrator privileges? (Elevation of Privilege)
 - Could a user cause a *race condition* or overlapping transactions that allow him to overwithdraw or corrupt the database? (*No STRIDE category for this.*)
 
-STRIDE reminds the analysist to consider many different classes of threats, rather than focusing on a few. (attention bias)
+STRIDE reminds the analysist to consider many different classes of threats.
 
 Sources: [Microsoft — Secure by Design][microsoft-secure-design]; [OWASP — Threat Modeling Cheat Sheet][owasp-threat-model]
 
 ## Process for Attack Simulation and Threat Analysis (PASTA)
 
-PASTA is a risk-centric, attacker-oriented threat-modeling methodology (*process*).
+PASTA is a risk-centric, attacker-oriented threat-modeling methodology (or *process*).
 
-Its purpose is to connect technical threats and attack scenarios with the business consequences of a successful attack.
+Its purpose is to connect technical threats and attack scenarios with the "business" consequences of a successful attack.
 
-PASTA provides a structured seven-stage process for conducting the analysis:
+PASTA provides a seven-stage process for conducting the analysis:
 
 | Stage | Name                      | Main activity                                                                          |
-| ----- | ------------------------- | -------------------------------------------------------------------------------------- |
-| 1     | Define Objectives         | Establish business objectives, security requirements and risk considerations.          |
-| 2     | Define Technical Scope    | Identify the system components, technologies, infrastructure and interfaces.           |
-| 3     | Application Decomposition | Map architecture, data flows, assets, entry points and trust boundaries.               |
+|:-----:| ------------------------- | -------------------------------------------------------------------------------------- |
+| 1     | Define Objectives         | Establish "business" objectives, security requirements and risk considerations.          |
+| 2     | Define Technical Scope    | Identify the system components, technologies, infrastructure, and interfaces.           |
+| 3     | Application Decomposition | Map architecture, data flows, assets, entry points, and trust boundaries.               |
 | 4     | Threat Analysis           | Identify relevant threat actors, their motivations and capabilities.                   |
 | 5     | Vulnerability Analysis    | Identify weaknesses and vulnerabilities that could be exploited.                       |
 | 6     | Attack Modeling           | Develop attack scenarios and paths that could achieve an attacker's objectives.        |
@@ -151,7 +187,6 @@ Video:
 - Threat Modeling with PASTA <https://www.youtube.com/watch?v=hHIgW8ZUi4A>, OWASP seminar
 - PASTA for Cybersecurity (OWASP 2020) <https://www.youtube.com/watch?v=8k-I3vn8C2A>
 - Threat Modeling Toolkit <https://www.youtube.com/watch?v=KGy_KCRUGd4>
-- OWASP Threat Dragon? 
 
 https://gitlab.com/gitlab-com/gl-security/security-research/gitlab-standalone-instance
 
@@ -254,7 +289,7 @@ Sources: [MITRE — Getting Started with ATT&CK](https://attack.mitre.org/resour
 4. [LINDDUN official website][LINDDUN] — privacy threat categories and examples.
 5. [MITRE ATT&CK Getting Started][MITRE-ATT&CK] — Knowledge base on known attacks, extensively categorized. This is a great resource for identifying threats, vulnerabilities, and mitigations.
 
-[owasp-thread-model]: https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html
+[owasp-threat-model]: https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html
 [microsoft-secure-design]: https://www.microsoft.com/en-us/securityengineering/sdl/practices/secure-by-design
 [gitLab-threat-modeling]: https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/threat-modeling/
 ]gitlab-threat-model-howto]: https://handbook.gitlab.com/handbook/security/product-security/security-platforms-architecture/application-security/threat-modeling/howto/

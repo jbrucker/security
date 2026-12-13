@@ -2,5 +2,6 @@
     "MD007": { "indent": 4 },
     "MD013": false,
     "no-hard-tabs": true,
-    "heading-increment": false
+    "heading-increment": false,
+    "ul-indent": { "indent": 4 }
 }

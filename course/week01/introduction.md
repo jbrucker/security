@@ -15,48 +15,22 @@ The [NIST glossary][nist-glossary] defines "security" as:
 
 ## Security Model
 
-A *computer system security model* is a [conceptual] framework
-to understand, implement, and evaluate the security of a system.
+A *computer system security model* defines the security goals, rules, policies,
+and mechanisms for a "secure" system.
 
 A useful security model answers these questions:
 
 1. What needs to be protected? (Assets)
-2. Against whom or what? (Threats and Adversaries)
-3. What weaknesses allow a threat to be exploited? (Vulnerabilities)
-    - Also called *Attack Vectors*
-4. What properties should be maintained? (security goals)
-5. What policies and mechanisms enforce them? (policy and controls)
+2. What does it mean to be secure? (Security Goals)
+3. What properties should be maintained? (security properties)
+4. What policies and mechanisms enforce them? (policy)
+5. How will we know the policies are being followed and system is "secure"? (security controls, evaluation)
 
-**Vulnerabilities** - weaknesses that may allow a threat to be exploited
-
-**Security Controls** - measures and policies to avoid and detect the threats
 
 ### Assets
 
 Information, data, and physical assets. *Reputation* is an asset, too.
 
-### Threats, Vulnerabilities, and Risk
-
-**Threats** are anything that may compromize the system, even non-malicious.  
-
-- Ransomware attack that encrypts data and demands a payment
-- DoS attack to make system unassessible
-- Hardware failures, such as disk failure
-- Power or communication failure
-
-**Vulnerability** is any weakness that allows a threat to be exploited.
-
-- Software bugs
-- Weak authentication
-- Social engineering
-- Weak configuration or mis-configuration
-
-**Risks** the likelihood and impact of successfully exploiting a vulnerability.  
-*Impact* includes loss of money, loss of property, business interruption, damage to equipment, and others.
-
-- Theft of bank's customer data has a *severe impact*. 1) Legal penalties, 2) Loss of customers, 3) Loss of reputation, 4) possible business interruption.
-- Theft of data from your PC probably has not much *impact*.
-    - A serious impact would be if hacker could decrypt your password manager data, passkey data, or access crypto-currency wallet.
 
 ### Security Goals and the CIA Model
 
@@ -80,7 +54,7 @@ According to Ross Anderson:
 
 A security policy defines what actions, behavior, or states are allowed.
 
-It is *implemented* by security **mechanisms**.
+A policy is *implemented* by security **mechanisms**.
 
 Example: For a Google Classroom
 
@@ -111,7 +85,6 @@ They can be classified by function:
 
 ### Exercise on Security Mechanisms
 
->
 > You want to make your PC secure against these **threats**: hacking, loss of data, and theft of the computer.
 >
 > Specify one **security mechanism** from each of the above categories (Prevention, Detection, Corrective, Deterrence).
@@ -131,8 +104,8 @@ Start with:
 Then, to build a dependable system you need:
 
 - **Security Policy**: rules and practices to achieve security goal(s)
-    - May include *human components* such as "do not share or disclose passwords"
     - Rules cover information assets and, increasingly, physical assets
+    - May include *human components* such as "do not share or disclose passwords"
   
 - **Mechanisms**: tools, software, hardware, training, etc., used to implement your policy
     - Examples: encryption, access controls (based on user accounts or roles), passwords, hardware enforced permissions
@@ -140,6 +113,7 @@ Then, to build a dependable system you need:
         - Have you heard of [Hoxhunt](https://hoxhunt.com)?
   
 - **Incentive**:
+
     - the motive that people guarding and maintaining the system have to do their job properly; and the motive that the attackers have to try to defeat your policy.
     - Hacker's motive: money or idealogical reason to disrupt service
     - Employee motive: avoid lose of their job or peers' disapproval as result of a hack
@@ -156,11 +130,12 @@ To discover a good policy and mechanisms, first define the [Threat Model](./thre
 2. Identify potential threats to those assets.
 3. Identify vulnerabilities that could be exploited or occur spontaneously.
 4. Assess the likelihood and consequences of successful attack or exploit.
-5. Select appropriate security controls.
+5. Select appropriate security mechanisms and controls.
 6. Evaluate whether the controls adequately protect the assets.
 7. Monitor the system and reassess its security periodically.
+
+A **threat model** is used to define items 2 - 6.
 
 This process is ongoing. New vulnerabilities, threats, and changes in system
 requirements are inevitable.
 
-[anderson]:
