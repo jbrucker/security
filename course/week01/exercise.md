@@ -1,6 +1,6 @@
 ---
 title: Exercise: Create a Security Model for a Home Network
-order: 3
+order: 4
 ---
 
 In class, create a security model for a home network.

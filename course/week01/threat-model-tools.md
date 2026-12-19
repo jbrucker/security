@@ -5,7 +5,7 @@ order: 3
 
 > [!NOTE] Exercise: Perform Threat Modeling
 > Perform manual threat modeling for a simple system you are familiar with, like a home network or simply a home router.
-> Use a method like PASTA (7 steps) or STRIDE and create a threat model document.
+> Use PASTA (7 steps) or STRIDE and create a threat model document.
 
 How much confidence do you have in the completeness or accuracy of your threat assessment?
 
@@ -13,14 +13,14 @@ How effective do you think these techniques are?
 
 (I'll give you my own view after the class shares theirs.)
 
-## List of Alternatives
+## Threat Modeling Tools
 
 | Tool      | Use         |
 |-----------|-------------|
 | Dread Dragon | (**Non-AI**) Create visual model, identify actors, threats, mitigations |
-| Model+LLM | Invoke an LLM directly with your artifacts to produce a threat model |
+| Model + LLM | Invoke an LLM directly with your artifacts to produce a threat model |
 | Paranoid-cli | Iterative AI-assisted tool in Python applies threat frameworks and knowledge base |
-| Precogly  | Like Precogly but more enterprise focus and comprehensive. Web-based UI but some learning curve. |
+| Precogly  | Like Paranoid but more enterprise focus and comprehensive. Web-based UI but some learning curve. |
 
 Other tools are briefly described at the end of this document.
 
@@ -120,14 +120,14 @@ Weaknesses
 - weak at knowing your real architecture
 - may not infer unstated goals, or misinterpret your stated goals
 - tend to invent plausible components
-- miss business-logic abuse cases
-- risk ratings that look precise but are not so precise. 
+- miss some abuse cases
+- provides risk ratings that look precise but are not so precise
 
-Red Hat's own write-up makes the same point, saying an AI-generated threat model is a starting point for a conversation and an initial diagnostic to review, not a final solution. The best use is to have the AI generate a draft and checklist, then have someone who knows the system validate the data flow diagram, assumptions, and ratings.
+Red Hat's write-up on AI assisted threat modeling makes this point. They suggest an AI-generated threat model is a starting point for a conversation and an initial diagnostic to review. Have the AI generate a draft and checklist, then have a person who knows the system validate the data flow diagram, assumptions, and ratings.
 
 ---
 
-## Other Good AI-Assisted Tools
+## Other AI-Assisted Tools
 
 These are all good and worth knowing about.
 Depending on the system and desired output, some of them may be better than the one's above.  But there are too many to cover in this course.

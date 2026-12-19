@@ -2,6 +2,7 @@
 title: Threat Model
 order: 2
 ---
+
 A **threat model** specifies what threats (attacks) a system must withstand and how to implement them.It includes
 
 - the goal, including what needs to be protected
