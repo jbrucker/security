@@ -4,6 +4,8 @@
 code/
 # references is a separate repository
 references/
+# OWASP stuff is old.
+OWASP/
 # Special directories not to publish
 00-inbox/
 bin/

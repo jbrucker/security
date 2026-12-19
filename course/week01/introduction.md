@@ -13,24 +13,23 @@ The [NIST glossary][nist-glossary] defines "security" as:
 
 [nist-glossary]: https://csrc.nist.gov/glossary
 
+---
+
 ## Security Model
 
-A *computer system security model* defines the security goals, rules, policies,
-and mechanisms for a "secure" system.
+A *computer system security model* defines the security goals, rules, policies, and mechanisms for a "secure" system.
 
 A useful security model answers these questions:
 
-1. What needs to be protected? (Assets)
+1. What needs to be protected? (Scope of the system and the Assets)
 2. What does it mean to be secure? (Security Goals)
 3. What properties should be maintained? (security properties)
-4. What policies and mechanisms enforce them? (policy)
-5. How will we know the policies are being followed and system is "secure"? (security controls, evaluation)
-
+4. What policies and mechanisms enforce them?
+5. How will we know the policies are being followed and system is "secure"? (assurances, controls, evaluation)
 
 ### Assets
 
 Information, data, and physical assets. *Reputation* is an asset, too.
-
 
 ### Security Goals and the CIA Model
 
@@ -42,19 +41,27 @@ Many *security goals* relate to one of these:
 
 *Availability* and *Accessibility* -
 
+For businesses, **compliance** may strongly influence the security model.  It is sometimes called the **CIAC** model to include Compliance.
+
 ### Security Policy
 
 > [!NOTE] **What is a Security Policy?**
 >
 > Security policy is a definition of the properties of a secure system.  It defines the constraints on behavior of its members and constraints imposed on adversaries (mechanisms). For systems, the security policy addresses constraints on functions and flow among them, constraints on access by external systems and adversaries including programs and access to data by people. [Wikipedia]
 
-According to Ross Anderson:
-
-> "*A *security policy* is a document that clearly expresses what the prtection mechanisms are to achieve".
-
 A security policy defines what actions, behavior, or states are allowed.
 
 A policy is *implemented* by security **mechanisms**.
+
+Some examples of policies are:
+
+- all users must authenticate themselves before they can access the network or resources
+- OS software and device firmware is kept up-to-date
+
+Some mechanisms are:
+
+- "strong" passwords (at least 12 chars) and 2-factor authentication are required
+- configure computers and network devices to apply security updates automatically.  If that's not feasible, check for and apply updates weekly.
 
 Example: For a Google Classroom
 
@@ -118,24 +125,27 @@ Then, to build a dependable system you need:
     - Hacker's motive: money or idealogical reason to disrupt service
     - Employee motive: avoid lose of their job or peers' disapproval as result of a hack
 
-- **Assurances**:  how reliable are the mechanisms you apply? Evidence that the mechanisms are working and policy is being followed.
-    - Passwords for authentication has *low assurance*. 2FA or Passkeys is *higher*, but assumes a trusted device and no sharing.
-    - UPS with automatica voltage regulation (AVR) offers *high assurance* against power outage, as long as outage is not too long.
+- **Assurances** and **Verification**:  how reliable are the mechanisms you apply? How to verify that the mechanisms are working and policy is being followed?
 
-To discover a good policy and mechanisms, first define the [Threat Model](./threat-model.md)
+Example of *assurance**:
+
+- Passwords for authentication has *low assurance*. 2FA or Passkeys is *higher*, but assumes a trusted device and no sharing.
+- UPS with automatica voltage regulation (AVR) offers *high assurance* against power outage, as long as outage is not too long.
+
+For the "policy" section, a [Threat Model](./threat-model.md) may help uncover policies you need.
 
 ## Putting a Security Model into Practice
 
-1. Identify the assets that need protection.
-2. Identify potential threats to those assets.
-3. Identify vulnerabilities that could be exploited or occur spontaneously.
-4. Assess the likelihood and consequences of successful attack or exploit.
-5. Select appropriate security mechanisms and controls.
-6. Evaluate whether the controls adequately protect the assets.
-7. Monitor the system and reassess its security periodically.
+A **security model** should be paired with a [threat model](./threat-model.md) that includes *threats* and *mitigations*.
 
-A **threat model** is used to define items 2 - 6.
+The *security model* describes what security is desired, how to achieve it, and assurances.
 
-This process is ongoing. New vulnerabilities, threats, and changes in system
-requirements are inevitable.
+A *threat model* focuses on who/what may attack the system, their motive, and tactics.
 
+## Format of a Security Model
+
+There is no standard format.
+
+A few examples will be discussed in class.
+
+In *Guide to Computer Network Security* by Joseph Kizza, Section 7.2 (p. 156) gives a list of items to cover in a "Security Policy", another name for a "Security Model".
