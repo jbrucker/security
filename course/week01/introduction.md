@@ -15,17 +15,15 @@ The [NIST glossary][nist-glossary] defines "security" as:
 
 ---
 
-## Security Model
+## Designing a Secure System
 
-A *computer system security model* defines the security goals, rules, policies, and mechanisms for a "secure" system.
+A useful security design answers these questions:
 
-A useful security model answers these questions:
-
-1. What needs to be protected? (Scope of the system and the Assets)
+1. What needs to be protected? (Scope of the system and the assets)
 2. What does it mean to be secure? (Security Goals)
 3. What properties should be maintained? (security properties)
 4. What policies and mechanisms enforce them?
-5. How will we know the policies are being followed and system is "secure"? (assurances, controls, evaluation)
+5. How will we know the policies are being followed and system is "secure"? (assurances, verification, validation)
 
 ### Assets
 
@@ -98,7 +96,7 @@ They can be classified by function:
 
 ## A Systematic Approach to Security
 
-Ross Anderson, professor and security expert, recommends this approach. [Anderson, section 1.2][anderson]
+Prof. Ross Anderson, a security expert, recommends this approach. [Anderson, section 1.2][anderson]
 
 Start with:
 
@@ -119,7 +117,7 @@ Then, to build a dependable system you need:
     - Security awareness, training, and testing of personnel
         - Have you heard of [Hoxhunt](https://hoxhunt.com)?
   
-- **Incentive**:
+- **Incentives**:
 
     - the motive that people guarding and maintaining the system have to do their job properly; and the motive that the attackers have to try to defeat your policy.
     - Hacker's motive: money or idealogical reason to disrupt service
@@ -127,25 +125,5 @@ Then, to build a dependable system you need:
 
 - **Assurances** and **Verification**:  how reliable are the mechanisms you apply? How to verify that the mechanisms are working and policy is being followed?
 
-Example of *assurance**:
-
-- Passwords for authentication has *low assurance*. 2FA or Passkeys is *higher*, but assumes a trusted device and no sharing.
-- UPS with automatica voltage regulation (AVR) offers *high assurance* against power outage, as long as outage is not too long.
-
-For the "policy" section, a [Threat Model](./threat-model.md) may help uncover policies you need.
-
-## Putting a Security Model into Practice
-
-A **security model** should be paired with a [threat model](./threat-model.md) that includes *threats* and *mitigations*.
-
-The *security model* describes what security is desired, how to achieve it, and assurances.
-
-A *threat model* focuses on who/what may attack the system, their motive, and tactics.
-
-## Format of a Security Model
-
-There is no standard format.
-
-A few examples will be discussed in class.
-
-In *Guide to Computer Network Security* by Joseph Kizza, Section 7.2 (p. 156) gives a list of items to cover in a "Security Policy", another name for a "Security Model".
+    - A password for authentication has *low assurance*. 2FA or Passkeys is *higher*, but assumes a trusted device and no sharing.
+    - UPS with automatic voltage regulation (AVR) offers *high assurance* against power outage.
