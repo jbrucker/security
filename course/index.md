@@ -12,22 +12,29 @@ Security principles, cryptography, access control, authentication, operating sys
 
 ## Topics
 
-1. Security Model & Threat Model
+1. Security Concepts, Threat Model, and Security Design
 
 2. Policies & Mechanisms
 
-3. Designing and Implementing Defenses
+3. Why security is hard in practice
 
-4. Monitoring & Detection
+4. Designing and Implementing Defenses
 
-5. Mitigation
+5. Monitoring & Detection
 
-6. Why security is hard in practice
+6. Web Security Model, Mechanisms, and Technology
+
+7. Mobile Security
+
+8. Standards and Regulations
+    - stardards such as NIST Cybersecurity Framework (CSF)
+
 
 ## Weekly Schedule, tentative
 
 | Week | Topic
 |------|---------------------------
-|  1   | Security Concepts, Security Model, & Threat Model
-|  2   | Security Principles, Encryption & its use in Authentication
+|  1   | Security Concepts; an Approach to Secure a Network
+|  2   | Security Principles, Encryption, & its use in Authentication
 |  3   | Isolation: hardware, OS, container, and application level approaches
+

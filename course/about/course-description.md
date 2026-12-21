@@ -13,7 +13,7 @@ You are welcome to stop by my office any time, but preferably not the morning be
 We can also meet online via Discord or Google Meet. Email or message me to arrange a time.
 
 [google-classroom]: https://classroom.google.com/w/ODM3MzAzOTc1Mjgz/t/all
-[lecture-notes]: https://jbrucker.github.io/web-dev/
+[lecture-notes]: https://jbrucker.github.io/security/
 
 
 ## SKE Official Course Description
@@ -27,16 +27,16 @@ We can also meet online via Discord or Google Meet. Email or message me to arran
 Computer security; access control; authentication; authorization; cryptography;
 system safety; system backup and recovery, security policies.
 
-> A lot of buzz words without any detail.
+> Buzz words without any detail.
 
 ## Overview & Goal
 
+Learn security concepts, how to design a secure system, mechanisms and tools for security.  Where feasible, we will include the use of AI in security.
 
-## Prerequisite
+## Prerequisites
 
-- Software Development Security, SKE 01219325
+- Software Development Security - SKE 01219325
 - Computer Networks, such as 01204421 or 01219224
-
 
 ## Code for Email
 

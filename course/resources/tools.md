@@ -35,10 +35,90 @@ title: Security Tools
 
 ## CISA Cyber-Security Scanning Service
 
-The Cyber-Hygiene (CyHy) service scans a client's network for vulnerabilities. It's available to U.S. organizations and companies, and (apparently) qualifying international organizations.
+The Cyber-Hygiene (CyHy) service scans a client's network for vulnerabilities. It's available to U.S. organizations and companies, and (apparently) qualifying international organizations.  An organization must apply (by email) for the service.
 
 [Cyber-Hygiene Service overview](https://www.cisa.gov/cyber-hygiene-services)
 and [video](https://www.youtube.com/watch?v=j-2R5iHJjQ8).
 
-An organization has to apply (by email) for the service.
+## Threat Modeling Tools
+
+Tools you should know:
+
+| Tool      | Use         |
+|-----------|-------------|
+| Dread Dragon | (**Non-AI**) Create visual model, identify actors, threats, mitigations |
+| Model + LLM | Invoke an LLM directly with your artifacts to produce a threat model |
+| Paranoid-cli | Iterative AI-assisted tool in Python applies threat frameworks and knowledge base |
+| Precogly  | Like Paranoid but more enterprise focus and comprehensive. Web-based UI but some learning curve. |
+
+1. OWASP [Threat Dragon][threat-dragon]
+
+    - A non-AI tool.
+    - available as a desktop application or self-hosted web app in Docker 
+    - Use [Threat Dragon][threat-dragon] to construct data-flow diagrams including system components and trust boundary.
+    - Threats and mitigations can be added (a) manually, (b) Threat Dragon's rule-based engine, which identifies threats based on your flow diagram
+    - many good Youtube videos on how to use it
+
+[threat-dragon]: https://owasp.org/www-project-threat-dragon/
+
+2. OWASP [Precogly][Precogly]
+
+    - [Precogly.org][Precogly] is an open-source, AI-assisted threat modeling platform (tool and framework)
+    - it can be tailored by adding library packs (like Mitre ATT&CK, STRIDE, AWS Azure).  
+    - you provide a system description and/or diagrams. Procogly uses LLMs to build a threat model.
+    - You can run it locally in Docker or on their web platform.
+    - [Youtube Video](https://youtu.be/iSDU88X0XMw?si=RA40EyQtI4DBPpu6) is good description of what it does, and you'll learn some threat modeling concepts.
+    - how to [prompt Claude to generate a threat model][Precogly-AI-TM-generation] for input to Precogly, from the [Precogly documentation][Precogly-docs]
+
+> [!NOTE] [Precogly AI Model Generation][Precogly-AI-TM-generation] is a useful guide (with explanations) of what to include in your system description when using AI to create a threat model.
+
+[Precogly]: https://www.precogly.org/
+[Precogly-docs]: https://precogly.github.io/precogly/
+[Precogly-AI-TM-generation]: https://precogly.github.io/precogly/guides/ai-threat-model-generation/
+
+3. Paranoid
+
+    -[Paranoid](https://pypi.org/project/paranoid-cli/) is a self-hosted tool written in Python.  It uses an LLM as backend.
+
+- Paranoid accepts architecture diagrams (PNG, JPG, Mermaid, maybe others) and text descriptions as input. 
+
+- Local LLM: Can use a locally installed Ollama instance, so the entire process can run locally.
+
+4. Use an LLM Directly for Threat Modeling
+
+    - use a Chatbot like Claude or ChatGPT to create a threat model
+    - input a system description and security goals into a chat assistant 
+    - [Precogly AI Model Generation][Precogly-AI-TM-generation] is a useful guide to what to include in your system description for Ai-chatbot threat modeling.
+
+5. STRIDE-GPT
+
+    - To be completed.  
+    - Good for agent-based analysis of code repositories and identifying threats to web applications. Less useful for a system with multiple, non-software components
+
+6. [Threat Shield][threat-shield]
+
+    - An open-source, AI-assisted tool from Germany.
+    - run [Threat Shield][threat-shield] in a Docker container on your own machine.  Requires an OpenAI API key.
+
+[threat-shield]: https://threatshield.eu/
+
+7. [AITM][AITM] looks similar in approach to Threat Shield.
+
+    You describe your system architecture and the tool will:
+    - Identify assets: components, services, databases, external dependencies
+    - Map data flows: communication paths, protocols, encryption status
+    - Discovers threats: using STRIDE methodology with CWE mapping
+    - Score risks by severity
+    - Recommend mitigation: specific, actionable fixes for each threat
+    - Backend can be OpenAI, Amazon Bedrock, or Ollama
+    - The [Github repo][AITM] has a [cost comparison](https://github.com/aisecuritytools-ai/ai-powered-threat-modeling#%EF%B8%8F-supported-models)
+
+[AITM]: https://github.com/aisecuritytools-ai/ai-powered-threat-modeling
+
+8. Red Hat Agentic-threat-modeling (Red Hat Product Security)
+
+    - For a code base, it profiles likely attacks on a feature or service, then writes narrative attack scenarios.  
+    - intended to analyze software assets (code).
+    - A free module for Claude Code, Cursor, and Gemini CLI. 
+    - You must have an account (API key) for the model you choose
 
