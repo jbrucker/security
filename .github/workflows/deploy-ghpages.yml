@@ -34,11 +34,11 @@ jobs:
       - name: Checkout repository (for site index page)
         uses: actions/checkout@v7
 
-      - name: Download MkDocs build into _site/mkdocs
+      - name: Download MkDocs build into _site/
         uses: actions/download-artifact@v8
         with:
           name: mkdocs-site
-          path: _site/mkdocs
+          path: _site/
 
       - name: Download VitePress build into _site/vitepress
         uses: actions/download-artifact@v8
@@ -46,8 +46,8 @@ jobs:
           name: vitepress-site
           path: _site/vitepress
 
-      - name: Add landing page
-        run: cp site-root/index.html _site/index.html
+      - name: Add landing page (not needed now)
+        run: echo cp site-root/index.html _site/index.html
 
       - name: Show the assembled site layout
         run: find _site -maxdepth 3 | sort
