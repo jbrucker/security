@@ -2,7 +2,7 @@
 title: Written References
 ---
 
-[Security Engineering, 3E](https://www.cl.cam.ac.uk/archive/rja14/book.html)
+[Security Engineering, 3E](https://www.cl.cam.ac.uk/archive/rja14/book.html) by Ross Anderson
 
 - The standard foundation textbook for computer security.  It describes many aspects of security and explains why things fail.
 - The book is crowded with anecdotes and "stories" that can make it hard to focus on the topic.
@@ -13,6 +13,16 @@ title: Written References
 
 - Cloudflare is a leading network security firm that provides both DNS and DNS-over-HTTPS (DOH) service.  Firefox's default DOH provider is Cloudflare.
 - Cloudflare's DNS servers are 1.1.1.1 and 1.1.1.2 (filters malicious sites).
+
+[NIST SP-800 Series](https://csrc.nist.gov/publications/sp800) Publications on Computer (and Network) Security.
+- An index of publications.
+- A good source of **semester projects & presentation topics**.
+
+[NIST SP-1800 Series]( ) Cybersecurity Practices Guides.
+- Guidelines for specific applications.
+- Another good source of **semester projects & presentation topics**.
+
+[Engineering Trustworthy Secure Systems](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final)
 
 [Intro to TLS](https://hpbn.co/transport-layer-security-tls/), essential knowledge for developers using secure network connections.
 
