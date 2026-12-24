@@ -18,15 +18,17 @@ Security principles, cryptography, access control, authentication, operating sys
 
 3. Why security is hard in practice
 
-4. Designing and Implementing Defenses
+4. Cryptography and Encryption
 
-5. Monitoring & Detection
+5. Designing and Implementing Defenses
 
-6. Web Security Model, Mechanisms, and Technology
+6. Monitoring & Detection
 
-7. Mobile Security
+7. Web Security Model, Mechanisms, and Technology
 
-8. Standards and Regulations
+8. Mobile Security
+
+9. Standards and Regulations
     - stardards such as NIST Cybersecurity Framework (CSF)
 
 

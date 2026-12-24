@@ -32,6 +32,28 @@ A **threat model** specifies
 > - **Evaluate**: Did we do a good enough job? (*analysis and review*)
 There is overlap between a *security model* and a *threat model*, but their purpose is different.
 
+### Parts of a Threat Model
+
+- **Goal**
+- **Assets to Protect**: Information, services, infrastructure, credentials
+- **Threat actors and their capabilities**: Criminals, insiders, competitors, nation-state actors
+- **Incentives**: what is threat actor's goal?
+- **Attack scenarios**: Ways an attacker might compromise the system. Consider:
+    - **Attack surfaces**: Network interfaces, applications, APIs, physical access
+    - **Vulnerabilities**: Weaknesses that could be exploited
+- **Prevention**: how to prevent or reduce chances of successful attack?
+- **Detection**: how to detect an attack?
+- **Response**: what to do during/after a compromise?
+
+Helpful tools:
+
+1. [Threat Model Worksheet](https://saweis.net/threatworksheet/) may be useful.
+
+2. ATT&CK Knowledge-based of known tactics and techniques.
+
+3. [CVE][CVE] and [CWE][CWE] reporting systems.
+
+
 ### Threat Model vs Security Model
 
 A **threat model** focuses on the threats (attacks) and risks. It is done from an *adversarial* point of view.
@@ -46,23 +68,6 @@ A **security model** focuses on the desired level of security, policies, mechani
 | Content         | Goals, policies, mechanisms, auditing   | Adversary capabilities, attack surface, threats, alerts, mitigations |
 | Nature          | Somewhat formal, stable                 | Informal, continually evolving, dynamic  |
 | Failure         | Policy or scope is wrong or incomplete  | Attacker overcomes migitations; unforeseen attacks |
-
-**Using Threat and Security Models Together**
-
-- Identify the system and its desired security properties.
-- Then model threats.
-- Then construct a security model that incorporates knowledge from the threat model.
-
-### Parts of a Threat Model
-
-- **Goal**
-- **Assets to Protect**: Information, services, infrastructure, credentials
-- **Threat actors and their capabilities**: Criminals, insiders, competitors, nation-state actors
-- **Attack surfaces**: Network interfaces, applications, APIs, physical access
-- **Vulnerabilities**: Weaknesses that could be exploited
-- **Attack scenarios**: Ways an attacker might compromise the system
-- **Mitigations**: Measures to reduce the likelihood or impact of attacks
-
 ---
 
 ### Threats, Vulnerabilities, and Risk
