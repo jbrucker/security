@@ -22,13 +22,13 @@ Many *security goals* concern one of these:
 
 **Integrity** - ensuring that information is not changed, and that it is accurate and complete.
 
-**Availability** and **Accessibility** - ensuring that the purpose (intended functionality) of the system is met and that it is *accessible* to those who need to use it.
+**Availability** and **Accessibility** - the purpose (intended functionality) of the system is met and it is **accessible** to those who need to use it.
 
-Many businesses must comply with laws or regulations for data protection and security.  Record-keeping is often a requirement, too.  This creates 2 more categories:
+Many businesses must comply with laws or regulations for data protection and security.  Record-keeping is often required, too.  This creates 2 more categories:
 
 *Compliance* - adhering to laws, regulations, or standards.
 
-*Auditability* - gathering and retaining information related to the use and state of system's assets, sufficient for things such as verifying compliance or analysis of usage and behavior.
+*Auditability* - retaining information related to the use and state of system's assets, sufficient for things such as verifying compliance or analysis of usage and behavior.
 
 Definitions based on the [SANS Glossary][sans-glossary].
 
@@ -36,13 +36,13 @@ Definitions based on the [SANS Glossary][sans-glossary].
 
 ## Designing a Secure System
 
-A useful security design answers these questions:
+A security design answers these questions:
 
 1. What needs to be protected? (Scope of the system and the assets)
 2. What does it mean to be secure? (Security Goals)
-3. What properties should be maintained? (security properties)
-4. What policies and mechanisms enforce them?
-5. How will we know security is working & the policies are being followed? (assurances, verification, validation)
+3. What properties should be maintained? (security policy & properties)
+4. What mechanisms enforce them?
+5. How will we know the security plan is working & policies are being followed? (assurances, verification, validation)
 
 ### Assets
 
@@ -56,7 +56,7 @@ Information, data, and physical assets. *Reputation* is an asset, too.
 
 A security policy defines what actions, behavior, or states are allowed.
 
-A policy is *implemented* by security **mechanisms**.
+**Mechanisms** are techniques that *implement* a policy.
 
 Some examples of policies are:
 
@@ -66,7 +66,7 @@ Some examples of policies are:
 Some mechanisms for these policies are:
 
 - require "strong" passwords (at least 12 chars) and 2-factor authentication
-- configure computers and network devices to apply security updates automatically.  If not possible, then manually apply updates weekly.
+- configure computers and network devices to apply security updates automatically.  If auto-update is not possible, then manually apply updates weekly.
 
 ### Example: Google Classroom
 

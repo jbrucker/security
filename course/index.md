@@ -32,11 +32,11 @@ Security principles, cryptography, access control, authentication, operating sys
     - stardards such as NIST Cybersecurity Framework (CSF)
 
 
-## Weekly Schedule, tentative
+## Topics by Week, tentative
 
 | Week | Topic
 |------|---------------------------
-|  1   | Security Concepts; an Approach to Secure a Network
+|  1   | Security Concepts; Threat Model; Security Design
 |  2   | Security Principles, Encryption, & its use in Authentication
 |  3   | Isolation: hardware, OS, container, and application level approaches
 

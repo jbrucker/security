@@ -172,4 +172,3 @@ It profiles who is likely to attack a feature or service, then writes narrative 
 Code is checked against six structured threat modeling frameworks. It has an interactive mode (`/threat-model`) and a fast autopilot mode (`/threat-model-quick`).
 
  It works best if you have code to point it at. The tool itself is free, but you'll need access to one of those AI assistants.
-
