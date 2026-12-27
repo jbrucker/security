@@ -73,8 +73,9 @@ nav:
       - Intro to Security:        week01/introduction.md
       - Security Design:          week01/security-engineering.md
       - Threat Model:             week01/threat-model.md
+      - Thread Model Exercise:    week01/exercise-1.md
       - Threat Modeling Tools:    week01/threat-model-tools.md
-      - Exercise:                 week01/exercise.md
+      - Security Exercise:        week01/exercise-2.md
     - "Week 2: Encryption":       week02/index.md
   - Resources:
     - resources/readings.md

@@ -22,7 +22,7 @@ title: Written References
 - Guidelines for specific applications.
 - Another good source of **semester projects & presentation topics**.
 
-[Engineering Trustworthy Secure Systems](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final)
+[Engineering Trustworthy Secure Systems](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final), NIST Pub SP-800-160.
 
 [Intro to TLS](https://hpbn.co/transport-layer-security-tls/), essential knowledge for developers using secure network connections.
 
@@ -31,9 +31,9 @@ TLS: **Let's Encrypt**: [Documentation](https://letsencrypt.org/docs/),
 [Rate Limits](https://letsencrypt.org/docs/rate-limits/)
 
 **OWASP** - links to be added.
-- Extensive documentation and tools.
+- Good documentation and tools on web security, threat modeling, and more.
 
-Recommended Professional Curriculum for Cybersecurity
+What does a cybersecurity professional need to know?
 
 - ACM & IEEE [Cybersecurity Curriculum](docs/Cybersecurity-Curricula-2017.pdf) - recommended background knowledge. Now old (2017).
 

@@ -4,7 +4,7 @@ title: Computer Systems Security
 
 ## Class Meetings
 
-Class meets Thursday 9:00 - 12:00
+Class meets Thursday 9:00 - 12:00, CPE Room 709
 
 ## Official Course Description
 
@@ -29,14 +29,5 @@ Security principles, cryptography, access control, authentication, operating sys
 8. Mobile Security
 
 9. Standards and Regulations
-    - stardards such as NIST Cybersecurity Framework (CSF)
-
-
-## Topics by Week, tentative
-
-| Week | Topic
-|------|---------------------------
-|  1   | Security Concepts; Threat Model; Security Design
-|  2   | Security Principles, Encryption, & its use in Authentication
-|  3   | Isolation: hardware, OS, container, and application level approaches
+    - NIST Cybersecurity Framework (CSF)
 

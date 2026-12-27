@@ -1,6 +1,6 @@
 ---
 title: Threat Modeling Tools
-order: 3
+order: 5
 ---
 
 > [!NOTE] Exercise: Perform Threat Modeling

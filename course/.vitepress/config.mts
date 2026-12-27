@@ -75,8 +75,10 @@ const vitePressSidebarOptions = {
   // Glob pattern to exclude files from nav
   excludeByGlobPattern: [
     'draft/',
+    'exercises/',
     'README.md',
-    '**-solution.md'
+    '**-solution.md',
+    'solution/'
   ]
 };
 

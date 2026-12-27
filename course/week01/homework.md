@@ -1,6 +1,6 @@
 ---
 title: Homework 1
-order: 5
+exclude: true
 ---
 
 ## DRAFT - not complete yet

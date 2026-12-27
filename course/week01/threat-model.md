@@ -1,6 +1,6 @@
 ---
 title: Threat Model
-order: 2
+order: 4
 ---
 > [!NOTE] Threat
 > A **threat** is any potential cause of harm to an asset or the system.  *Not only malicious attacks.*

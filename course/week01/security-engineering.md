@@ -1,6 +1,6 @@
 ---
 title: How to Design System Security?
-order: 2
+order: 3
 ---
 
 > How complex your process is and how much documentation is required depend

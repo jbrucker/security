@@ -1,5 +1,30 @@
 # How to Configure VitePress for Course Material
 
+## Excluding Pages
+
+- Exclude a page from navigation and sidebar. Page is still accessible through its URL.
+- Exclude a page from build entirely.
+
+1. **Exclude via page front matter** - used by `vitepress-sidebar` plugin
+
+    ```yaml
+    ---
+    title: Internal use only
+    exclude: true
+    ---
+    ```
+    and in VitePress config file:
+
+    ```typescript
+    export default defineConfig(
+      withSidbar(
+        { ... },
+        { excludeFilesByFrontmatterFieldName: 'exclude' }
+      )
+    );
+    ```
+
+
 ## Requirement
 
 I like the appearance of VitePress and the more standard Markdown, but creating the navigation bar in VitePress seems to be less well documented and more tedious than with MkDocs.

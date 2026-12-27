@@ -1,6 +1,6 @@
 ---
 title: Exercise - Secure a Home Network
-order: 4
+order: 6
 ---
 
 The goal is to improve the security of a home network.

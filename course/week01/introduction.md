@@ -1,5 +1,5 @@
 ---
-title: Intro to Security and Security Models
+title: Introduction to Security
 order: 1
 ---
 
@@ -14,7 +14,7 @@ The [NIST glossary][nist-glossary] defines "security" as:
 [nist-glossary]: https://csrc.nist.gov/glossary
 [sans-glossary]: https://www.sans.org/security-resources/glossary-of-terms
 
-### Security Requirements and the CIA Model
+### Security Goals and the CIA Model
 
 Many *security goals* concern one of these:
 
@@ -24,11 +24,11 @@ Many *security goals* concern one of these:
 
 **Availability** and **Accessibility** - the purpose (intended functionality) of the system is met and it is **accessible** to those who need to use it.
 
-Many businesses must comply with laws or regulations for data protection and security.  Record-keeping is often required, too.  This creates 2 more categories:
+Many organizations must comply with laws and regulations for data protection and security.  Record-keeping may be required, too.  This creates 2 more categories:
 
 *Compliance* - adhering to laws, regulations, or standards.
 
-*Auditability* - retaining information related to the use and state of system's assets, sufficient for things such as verifying compliance or analysis of usage and behavior.
+*Auditability* - retaining information related to the use and state of system's assets, sufficient for things such as verifying compliance or analysis of usage and behavior. Also called *Accountability*.
 
 Definitions based on the [SANS Glossary][sans-glossary].
 
@@ -56,17 +56,22 @@ Information, data, and physical assets. *Reputation* is an asset, too.
 
 A security policy defines what actions, behavior, or states are allowed.
 
-**Mechanisms** are techniques that *implement* a policy.
-
-Some examples of policies are:
+Examples of policies are:
 
 - all users must authenticate themselves before they can access the network or resources
+- authentication must be strong enough to resist brute-force attacks
 - OS software and device firmware is kept up-to-date
 
-Some mechanisms for these policies are:
+**Mechanisms** are techniques that *implement* a policy.
+
+Mechanisms for the above policies are:
 
 - require "strong" passwords (at least 12 chars) and 2-factor authentication
-- configure computers and network devices to apply security updates automatically.  If auto-update is not possible, then manually apply updates weekly.
+- "set password" requires a level of complexity
+- use corporate-wide password manager like BitWarden to enforce password rules
+- password are stored encrypted & hashed using a time-hard algorithm (scrypt, Argon2) with salt
+- security awareness training and testing for personnel -- Have you heard of [Hoxhunt](https://hoxhunt.com)?
+- configure computers and network equipment to apply security updates automatically.  If auto-update is not possible, then manually apply updates weekly.
 
 ### Example: Google Classroom
 
@@ -105,19 +110,6 @@ The [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework/csf-11-qu
 - Respond
 - Recover
 
-### Exercise on Security Mechanisms
-
-> You want to make your PC secure against the threats of **hacking**, **loss of data**, and **theft** of the computer.
->
-> Specify one **security mechanism** from each of these categories (Prevention, Detection, Corrective, Deterrence) for each threat.
-
-| Type        |  Hacking  | Data Loss   | Theft
-|-------------|-----------|-------------|-------
-| Preventive  |           |             |
-| Detection   |           |             |
-| Corrective  |           |             |
-| Deterrence  |           |             |
-
 ## Ross Anderson's Systematic Approach to Security
 
 Prof. Ross Anderson, a security expert, recommends this approach in [*Security Engineering 3E*][anderson], sect. 1.2
@@ -137,12 +129,9 @@ To build a dependable system you then need:
 **Security Policy**: rules and practices to achieve security goals
 
 - Rules cover information assets and physical assets
-- May include *human components* such as "do not share or disclose passwords"
+- Rules also include *human components* such as "do not share or disclose passwords"
   
-**Mechanisms**: tools, software, hardware, training, etc., used to implement your policy
-
-- Examples: encryption, access controls (based on user accounts or roles), passwords, hardware enforced permissions
-- Security awareness, training, and testing of personnel --  Have you heard of [Hoxhunt](https://hoxhunt.com)?
+**Mechanisms**: tools, software, hardware, training, etc., used to implement policy
   
 **Incentives**:
 
@@ -156,3 +145,4 @@ To build a dependable system you then need:
 - UPS with automatic voltage regulation (AVR) offers *high assurance* against power outage.
 
 > [Prof. Ross Anderson](https://en.wikipedia.org/wiki/Ross_J._Anderson) was a professor, researcher, and trail-blazer in the field of security engineering.  The final edition of his book [*Security Engineering*][anderson] is available free(!) from the University of Cambridge.
+
