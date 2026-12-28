@@ -11,10 +11,11 @@
   "devDependencies": {
     "debug": "^4.4.3",
     "mermaid": "^11.17.2",
-    "vitepress": "^1.6.3",
-    "vitepress-sidebar": "^1.41.0"
+    "vitepress": "^1.6.4",
+    "vitepress-sidebar": "^1.41.1"
   },
   "allowScripts": {
-    "vitepress-sidebar@1.41.0": true
+    "vitepress-sidebar@1.41.0": true,
+    "esbuild@0.21.5": true
   }
 }
