@@ -33,3 +33,20 @@ Security principles, cryptography, access control, authentication, operating sys
 ## Class Meetings
 
 Class meets Thursday 9:00 - 12:00, CPE Room 709
+
+## Semester Dates
+
+Event                            | Date
+---------------------------------|------------
+First day of classes             | Jan 4
+Kaset Fair                       | Jan 29 – Feb 6
+Student Teaching Eval. (Round 1) | Feb 15–19
+Midterm Exams                    | Feb 20–28
+Last Day to Withdraw with 'W', no penalty | Mar 15
+Last Day to Withdraw with 'W', with penalty | Apr 19
+Student Teaching Eval. (Round 2) | Apr 19–23
+Faculty Online Self-Evaluation   | Apr 19–23
+Last Day of Instruction          | Apr 25
+Final Exams                      | Apr 26 – May 7
+End of Semester                  | May 10
+Deadline to Submit Grades        | May 17
