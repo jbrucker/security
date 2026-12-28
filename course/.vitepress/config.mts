@@ -1,12 +1,12 @@
 import { defineConfig } from 'vitepress';
 import { withSidebar } from 'vitepress-sidebar';
 
-// This causes errors. fastdom imports undefined module "default"
+// "withMermaid" causes errors. fastdom imports undefined module "default"
 // import { withMermaid } from 'vitepress-plugin-mermaid'
 
 const vitePressConfig = {
   title:       'Computer Systems Security',
-  description: 'Course material for 219411/204437',
+  description: 'Course material for 204437/219411',
 
   // GitHub Pages serves at https://<user>.github.io/<repo>/
   // Set base to '/<repo>/' there. Use '/' for your own web server root.
@@ -14,8 +14,8 @@ const vitePressConfig = {
   base: '/security/vitepress/',
   cleanUrls: true,
   lastUpdated: true,
-
-  // Slides (PDFs) live in course/public/slides/ and may not exist yet
+  // ignoreDeadLines: true,  // to ignore all
+  // slides (PDFs) may not exist yet
   ignoreDeadLinks: [/\.pdf$/],
 
   // Turn ```mermaid blocks into a <Mermaid> component

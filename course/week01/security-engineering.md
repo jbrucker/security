@@ -99,8 +99,8 @@ The result is an understanding of the security problems that your design needs t
 
 ## References
 
-1. **Primary reference**: NIST SP 800-160 Vol. 1 Rev. 1, [*Engineering Trustworthy Secure Systems*](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final)
-    - excellent single reference covering security engineering.
+1. NIST SP 800-160, [*Engineering Trustworthy Secure Systems*](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final)
+    - excellent reference for security engineering concepts.
     - NIST does not prescribe the same steps used here.
     - Covers:
         - Understanding stakeholder needs and assets.
@@ -110,7 +110,7 @@ The result is an understanding of the security problems that your design needs t
         - Security implementation.
         - Verification, validation, and assurance.
 
-2. **Threat Modeling**: [*OWASP Threat Modeling Cheat Sheet*](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html)
+2. Threat Modeling: [*OWASP Threat Modeling Cheat Sheet*](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html)
 
     - Uses a structured threat-modeling process:
     - System decomposition.
@@ -123,11 +123,11 @@ The result is an understanding of the security problems that your design needs t
 
 3. [*Microsoft Security Development Lifecycle*](https://learn.microsoft.com/en-us/windows/security/security-foundations/msft-security-dev-lifecycle). 
     - Secure *software* development lifecycle. Not application to broader range of systems.
-    - Used at Microsoft since 2004, but their software is *still* riddled with bugs. So why should we trust it?
+    - Used at Microsoft since 2004, but Microsoft's software is *still* riddled with bugs. So why should we trust it?
 
-4. For scope and risk: NIST SP 800-30 Rev. 1, [*Guide for Conducting Risk Assessments*],
-5. NIST SP 800-37 Rev. 2, [*Risk Management Framework]() - categorize the system by C.I.A. impact.
-6. Ross Anderson, [*Security Engineering*]() 3E. Free online. Covers design principles, policy, and real-world failures.
+4. For scope and risk: NIST SP 800-30, *Guide for Conducting Risk Assessments*.
+5. NIST SP 800-37, *Risk Management Framework* - categorize the system by C.I.A. impact.
+6. Ross Anderson, [*Security Engineering*](https://www.cl.cam.ac.uk/archive/rja14/book.html) 3E. Free online. Covers design principles, policy, and real-world failures.
 7. Verification and validation: NIST SP 800-53A, which describes how to assess controls, and NIST SP 800-115, the technical guide to security testing.
 8. Control catalogs for the implementation step: NIST SP 800-53 or the CIS Controls (v8).
 

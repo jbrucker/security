@@ -2,10 +2,6 @@
 title: Computer Systems Security
 ---
 
-## Class Meetings
-
-Class meets Thursday 9:00 - 12:00, CPE Room 709
-
 ## Official Course Description
 
 Security principles, cryptography, access control, authentication, operating system security, database security, network security, security issues in computer systems and the Internet, laws related to computer system security.
@@ -20,14 +16,20 @@ Security principles, cryptography, access control, authentication, operating sys
 
 4. Cryptography and Encryption
 
-5. Designing and Implementing Defenses
+5. Designing for Security & Security Principles
 
 6. Monitoring & Detection
 
-7. Web Security Model, Mechanisms, and Technology
+7. Network security
 
-8. Mobile Security
+8. Web Security Model, Mechanisms, and Technology
 
-9. Standards and Regulations
+9. Mobile Security
+
+10. Standards and Regulations
     - NIST Cybersecurity Framework (CSF)
 
+
+## Class Meetings
+
+Class meets Thursday 9:00 - 12:00, CPE Room 709
