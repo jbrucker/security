@@ -12,11 +12,22 @@ Security principles, cryptography, access control, authentication, operating sys
 
 2. Policies & Mechanisms
 
-3. Why security is hard in practice
+3. Why security is hard in practice (short topic)
 
 4. Cryptography and Encryption
+    - Symmetric & Asymmetric encryption
+    - Recent findings on weakness in security guarantees of encryption
+    - Secure key exchange
+    - Hashing and digital signatures
+    - PKI
+    - Post-quantum crypto algorithms
+    - Secure messaging (Signal's double rachet, out-of-band key verification)
 
 5. Designing for Security & Security Principles
+    - this topic may be diffused into others and summarized much later
+    - Common principles like Least Privilege, Defense in Depth,
+    - Architectures like Zero Trust
+    - Isolation Mechanisms
 
 6. Monitoring & Detection
 
@@ -26,9 +37,16 @@ Security principles, cryptography, access control, authentication, operating sys
 
 9. Mobile Security
 
-10. Standards and Regulations
+10. Infrastructure Security?
+
+11. Standards and Regulations
     - NIST Cybersecurity Framework (CSF)
 
+12. Social Engineering & Security
+
+12. Student reports on a security topic of their choice
+    - Examples: securing Email, security IoT devices,
+      secure messaging, NIST special topics
 
 ## Class Meetings
 
@@ -43,6 +61,7 @@ Kaset Fair                       | Jan 29 – Feb 6
 Student Teaching Eval. (Round 1) | Feb 15–19
 Midterm Exams                    | Feb 20–28
 Last Day to Withdraw with 'W', no penalty | Mar 15
+Songkran Holiday                 | Apr 13-15
 Last Day to Withdraw with 'W', with penalty | Apr 19
 Student Teaching Eval. (Round 2) | Apr 19–23
 Faculty Online Self-Evaluation   | Apr 19–23
