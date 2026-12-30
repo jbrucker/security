@@ -60,7 +60,7 @@ A **threat model** specifies
     - Do the steps taken actually work?
     - See OWASP's [Review and Validation](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html#review-and-validation) section.
 
-### Weis's [Threat Modeling Worksheet](https://saweis.net/threatworksheet/)
+### Stephen Weis's [Threat Modeling Worksheet](https://saweis.net/threatworksheet/)
 
 [Stephen Weis](https://stweis.net) (software engineer with security focus) created a popular *[threat modeling worksheet](https://saweis.net/threatworksheet/)* with examples.
 It has 8-elements:

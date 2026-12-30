@@ -13,7 +13,7 @@ order: 3
 flowchart TD
     A["1. Define Scope, Assets, and Security Goals<br/>What are we protecting?<br/>What do we want to achieve?"]
     B["2. Threat Model<br/>What can go wrong; which threats matter most?"]
-    C["3. Security Design<br/>How will we address the threats?<br/>What security rules, policies, and principles will we apply?<br/>What assurances will be provided?"]
+    C["3. Security Design<br/>How will we address the threats?<br/>What security policies and principles will we apply?<br/>What assurances will be provided?"]
     D["4. Security Architecture<br/>What hardware, software, controls, and <br/> mechanisms will enforce the rules?"]
     E["5. Implementation and V&V<br/>Steps to implementing the security design.<br/>Test, monitor, and review."]
 
@@ -31,30 +31,28 @@ flowchart TD
 
 
 > Terminology:
-> In some files I use **security model** to refer to the requirements, scope, assets, security architecture, and assurances, but not the threat model.
-> But "security model" can refer to more abstract models such as Bell-LaPadula and Biba.
-> I'm looking for a better term.  
-> For now "System Security Plan" seems to be the best.
+> I haven't found good, widely used names for steps 3 & 4.
+> If you know a good name, *please suggest it*.
+> Some processes perform 3 & 4 together.
 
 ### 1 Scope, Assets, and Security Objectives
 
-- Describe the system. What is it we are protecting?
-- Specify the assets, boundaries, and constraints.
-- Create an inventory of assets.
-- may include "stakeholders" and their roles [in a home network, a "guest" (role) may use the network with fewer privileges]
-
-Define Security Objectives after you understand the scope of system and assets
-
-- Confidentiality, Integrity, Availability
+- Describe the system. What are we protecting?
+    - Specify the assets, boundaries, and constraints.
+    - Create an inventory of assets.
+    - "system" may include "stakeholders" and their roles. In a home network, a "guest" (role) may use the network with fewer privileges.
+- Define security objectives: Confidentiality, Integrity, Availability
 - Compliance: what laws, regulations, or standards must be satisfied?
     - what data do we have and where is it?
-- may include Safety, Privacy, Accountability, and Authenticity
+- Include Safety, Privacy, Accountability, and Authenticity, if they apply.
 
 ### 2. Threat Modeling and Risk Assessment
 
-What can go wrong?  What could defeat the security objectives?
+Threat Modeling is an aid to identifying threats and scope of the system you want to protect.
 
-### 3. System Security Design, *aka* "Security Model" or "Security Policy"
+A threat model looks at system from an adversary's point of view.
+
+### 3. System Security Design, *aka* "Security Policy"
 
 The security design includes
 
@@ -63,38 +61,26 @@ The security design includes
 - measures to satisfy laws, regulations, or standards
 - assurances: how will we know its working and the policies are being followed?
 
-Use the threat analysis to help identify what is needed.
+Use the threat analysis to help.
 
 Example: Home Network
 
-- Separate trusted hosts, IoT devices, and guests into different network segments.
-- Restrict communication between network segments.
-- Require strong authentication for administrative access.
-- Define firewall rules governing permitted network traffic.
-- Establish how updates are handled.
+- IoT devices should not be able to see or connect to trusted hosts (laptops, smartphones)
+- No inbound connections from the Internet should be allowed.
 
 Appendix C.3 of *Engineering Trustworthy Secure Systems* (NIST SP 800-160) defines the difference between *requirements*, *policy*, and 
-*Guide to Computer Network Security* by Joseph Kizza, Section 7.2 (p. 156) has a long list of items to cover in a "Security Policy", another name for a Security Design or Security Plan.
+*Guide to Computer Network Security* by Joseph Kizza, Section 7.2 (p. 156) has a long list of items to cover in a "Security Policy".
 
-### 4. Security Architecture
+### 4. Security Architecture & Mechanisms
 
 - physical and logical organization of the system
-- controls (mechanisms)
 - trust zones and trust boundary(s)
+- controls (mechanisms)
+
 
 ### 5. Implementation and V&V
 
-How will the security architecture be implemented?  What mechanisms for assurances?
-Establish:
-
-- What assets need protection?
-- Who might attack them?
-- What attack surfaces exist?
-- What vulnerabilities or weaknesses could be exploited?
-- What are the likely consequences of successful attacks?
-- Which threats deserve the highest priority?
-
-The result is an understanding of the security problems that your design needs to address.
+How will the security architecture be implemented?  What mechanisms provide assurances?
 
 
 ## References

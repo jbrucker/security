@@ -3,6 +3,8 @@ title: Exercise - Secure a Home Network
 order: 6
 ---
 
+**DRAFT**
+
 The goal is to improve the security of a home network.
 
 We will follow the procedure described in class.

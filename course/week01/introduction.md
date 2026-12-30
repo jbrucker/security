@@ -20,11 +20,11 @@ Many *security goals* concern one of these:
 
 **Confidentiality** - ensuring that information is disclosed only to those who are authorized to view/know it.
 
-**Integrity** - ensuring that information is not changed, and that it is accurate and complete.
+**Integrity** - ensuring that information is not changed, and that it is complete.
 
 **Availability** and **Accessibility** - the purpose (intended functionality) of the system is met and it is **accessible** to those who need to use it.
 
-Many organizations must comply with laws and regulations for data protection and security.  Record-keeping may be required, too.  This creates 2 more categories:
+Organizations often must comply with laws and regulations for data protection and security.  Record-keeping may also be required.  This creates 2 more categories:
 
 *Compliance* - adhering to laws, regulations, or standards.
 
@@ -41,7 +41,7 @@ A security design answers these questions:
 1. What needs to be protected? (Scope of the system and the assets)
 2. What does it mean to be secure? (Security Goals)
 3. What properties should be maintained? (security policy & properties)
-4. What mechanisms enforce them?
+4. What mechanisms enforce these policies & properties?
 5. How will we know the security plan is working & policies are being followed? (assurances, verification, validation)
 
 ### Assets
@@ -56,7 +56,7 @@ Information, data, and physical assets. *Reputation* is an asset, too.
 
 A security policy defines what actions, behavior, or states are allowed.
 
-Examples of policies are:
+Examples of **policies** are:
 
 - all users must authenticate themselves before they can access the network or resources
 - authentication must be strong enough to resist brute-force attacks
@@ -98,7 +98,7 @@ They can be classified by function:
 | Type        | Definition       | Example
 |-------------|------------------|---------------------------------
 | Preventive  | stop a threat from working  | Access control, firewall for network
-| Detection   | notice a security violation is occurring or occurred | IDS, log monitoring & alerts
+| Detection   | notice a security violation is occurring or has occurred | IDS, log monitoring & alerts
 | Corrective  | limit damage & restore a secure state | redundant servers with failover, patch software
 | Deterrence  | discourage attempts to compromize security | Legal penalty, time-intensive encryption
 
