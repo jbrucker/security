@@ -49,10 +49,10 @@ jobs:
       - name: Add landing page (not needed now)
         run: echo cp site-root/index.html _site/index.html
 
-      - name: Show the assembled site layout
+      - name: Show the assembled site layout for debugging
         run: find _site -maxdepth 3 | sort
 
-      - name: Configure site for Pages
+      - name: Configure site for GH Pages
         uses: actions/configure-pages@v6
 
       - name: Package site documents

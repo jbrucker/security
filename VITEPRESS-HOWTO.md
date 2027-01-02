@@ -13,6 +13,7 @@
     exclude: true
     ---
     ```
+
     and in VitePress config file:
 
     ```typescript
@@ -24,10 +25,9 @@
     );
     ```
 
-
 ## Requirement
 
-I like the appearance of VitePress and the more standard Markdown, but creating the navigation bar in VitePress seems to be less well documented and more tedious than with MkDocs.
+I like the appearance of VitePress and the more standard Markdown, but creating the navigation bar in VitePress is less well documented and more tedious than with MkDocs.
 
 Features I like in MkDocs are:
 
@@ -38,7 +38,7 @@ Features I like in MkDocs are:
 
 ## Solution
 
-The key is to distinguish between two things:
+The key is to distinguish between:
 
 1. **Navigation structure:** The hierarchy of sections, subsections, and\
    pages. This can be generated automatically rather than maintained\
@@ -47,7 +47,7 @@ The key is to distinguish between two things:
    sections, and table of contents are displayed. This can be customized\
    in VitePress.
 
-Approach this by making the directory structure the authoritative\
+Approach this by making the directory structure the authoritative
 definition of the course organization, and generating the navigation from it.
 
 That avoids maintaining two separate representations of the same structure.
@@ -142,7 +142,7 @@ Every major section and lecture has an `index.md`.
 > the index page is actual content, not merely a navigation heading.
 
 For example, selecting *Threat Modeling* in the sidebar can open its
-overview page, which might contain:
+index page, which might contain:
 
 - Introduction.
 - Learning objectives.
@@ -151,17 +151,15 @@ overview page, which might contain:
 - Required readings.
 - In-class activities.
 
-This is the behavior you described wanting from MkDocs.
+### Install automatic sidebar generation
 
-### Installing automatic sidebar generation
-
-```
+```shell
 npm install --save-dev vitepress-sidebar
 ```
 
 Then, in `.vitepress/config.mts`:
 
-```
+```typescript
 import { defineConfig } from 'vitepress'
 import { withSidebar } from 'vitepress-sidebar'
 
@@ -196,7 +194,7 @@ while the navbar contains just four manually maintained entries.
 You could add or remove dozens of lecture pages without changing the
 navigation configuration.
 
-## **3. Top-level sections as tabs**
+## 3. Top-level sections as tabs
 
 VitePress already supports this through its `themeConfig.nav` setting.
 
@@ -229,13 +227,13 @@ from that array.
 [image](https://www.google.com/s2/favicons?domain=https://vitepress.dev\&sz=32)
 
 
-## **4. Collapsible subsections and section landing pages**
+## 4. Collapsible subsections and section landing pages
 
 VitePress supports collapsible sidebar groups natively.
 
 For example:
 
-```
+```typescript
 sidebar: [
   {
     text: 'Threat Modeling',
@@ -274,7 +272,7 @@ heading both navigable and expandable.
 [image](https://www.google.com/s2/favicons?domain=https://vitepress.dev\&sz=32)
 
 
-## **5. Moving the current-page TOC into the sidebar**
+## 5. Moving the current-page TOC into the sidebar
 
 This is the one requirement that needs some customization.
 
@@ -283,7 +281,7 @@ VitePress's default behavior is to display the current page's outline\
 
 It provides two relevant configuration options:
 
-```
+```typescript
 themeConfig: {
   aside: false,
   outline: [2, 3]
@@ -295,7 +293,7 @@ The `outline` setting controls which heading levels are included.
 
 There is also:
 
-```
+```markdown
 ---
 aside: left
 ---
@@ -305,9 +303,10 @@ This moves the aside to the left, but it does not integrate the TOC\
 directly into the navigation sidebar as MkDocs does.
 
 Documentation:
-[VitePress default theme configuration](https://vitepress.dev/reference/default-theme-config).
 
-### Solution: extend the default theme
+- [VitePress default theme configuration](https://vitepress.dev/reference/default-theme-config).
+
+### Solution: Extend the default theme
 
 VitePress provides an official mechanism for extending its default theme
 using Vue components and layout slots.
@@ -364,7 +363,7 @@ The relevant documentation:
 - [Extending the default theme](https://vitepress.dev/guide/extending-default-theme)
 - [VitePress runtime API](https://vitepress.dev/reference/runtime-api)
 
-### **Making the TOC position selectable**
+### Making the TOC position selectable
 
 A runtime toggle for the TOC is feasible.
 
@@ -386,7 +385,7 @@ lecture.
 
 I would regard this as worthwhile customization.
 
-## Overall Recommendation
+## Overall Comparison of Vitepress & Mkdocs
 
 Elements in favor of VitePress are:
 
@@ -403,11 +402,12 @@ Elements in favor of VitePress are:
 | Search                          | Built-in local search           |
 | Publishing                      | GitHub Pages                    |
 
-The one potential complication is the TOC customization. However,
+One potential complication is the TOC customization. However,
 VitePress explicitly supports extending its default theme, so this is
 not an attempt to work around an inflexible framework.
 
-**Implement the automatic sidebar first, without changing the theme.** 
+**Implement the automatic sidebar first, without changing the theme.**
+
 - That should show how well the feature works in VitePress.
 - If it works, it eliminates most navigation maintenance.
 

@@ -1,4 +1,4 @@
-name: Build MkDocs site for subsequent deployment to Github Pages
+name: Build MkDocs site for deployment to Github Pages
 
 on:
   # push:

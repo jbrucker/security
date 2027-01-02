@@ -6,31 +6,53 @@ title: Computer Systems Security
 
 Security principles, cryptography, access control, authentication, operating system security, database security, network security, security issues in computer systems and the Internet, laws related to computer system security.
 
+## Learning Objectives
+
+**Discussion**: *what do you want to learn?*
+
+Obtain a good understanding of and ability to apply:
+
+1. Computer security issues and their impact on organizations
+2. How to design a system for (better) security that uses common security principles
+3. Policies, mechanisms, and common tools for computer security
+4. Sources of knowledge and current information about cybersecurity
+
+## Class Meetings
+
+Class meets Thursday 9:00 - 12:00, CPE Room 709.
+
 ## Topics
 
 1. Security Concepts, Threat Model, and Security Design
-    - Policies & Mechanisms
+
+    - Threat Modeling to discover assets and vulnerabilities
+    - Security Policies & Mechanisms
+    - Some security failures
+    - Sources of security information
 
 2. Why security is hard in practice (short discussion)
 
 3. Cryptography and Encryption
 
     - Symmetric & Asymmetric encryption
-    - Recent findings on weakness in security guarantees of encryption
+    - Recent findings on weakness in security guarantees of some algorithms
     - Secure key exchange
     - Hashing and digital signatures
-    - PKI
+    - PKI (may be covered under web security)
     - Post-quantum encryption algorithms
     - Secure messaging (Signal's double rachet, out-of-band key verification)
 
 4. Designing for Security & Security Principles
 
     - *this topic may be diffused into other topics and summarized later*
-    - Common principles like Least Privilege, Defense in Depth,
-    - Architectures like Zero Trust
+    - Common principles such as *Least Privilege*, *Defense in Depth*
+    - Architectures like *Zero Trust*, *Network Segmentation*
     - Isolation Mechanisms
 
 5. Monitoring & Detection
+
+    - what to monitor and how
+    - automated processing of logs
 
 7. Network security
 
@@ -46,7 +68,7 @@ Security principles, cryptography, access control, authentication, operating sys
 
 10. Infrastructure Security?
 
-    - Google's Infrastructure Security
+    - Google's Infrastructure Security as example
 
 11. Standards and Regulations
 
@@ -54,14 +76,56 @@ Security principles, cryptography, access control, authentication, operating sys
 
 12. Social Engineering & Security
 
-12. Student reports on a security topic of their choice
+    - phishing and other social engineering attacks
+    - psychological factors used by attackers
+    - the importance of security awareness and "training"
 
-    - Examples: securing Email, security IoT devices,
-      secure messaging, NIST special topics
+13. Student reports and presentation on a security topic of their choice. Examples:
 
-## Class Meetings
+    - securing Email (email servers or email clients in an organization)
+    - securing networks of IoT devices
+    - secure messaging, NIST special topics
+    - the NIST *Cybersecurity Practices Guides* (NIST SP-1800 Series) cover specific applications and are a good source of topic ideas 
+    - Complex but Very Impactful Project: [Cybersecurity Hygiene Service](projects/cyber-hygiene-service.md)
 
-Class meets Thursday 9:00 - 12:00, CPE Room 709
+## Evaluation
+
+| Assessment            | Approx. Weight |
+|-----------------------------|:--------:|
+| Midterm Evaluation          | 20 - 25% |
+| Final Evaluation            | 20 - 25% |
+| Assignments & Participation | 20 - 30% |
+| Project                     | 20 - 35% |
+
+Minimum Requirement to Pass
+
+- you must take the midterm and final evaluations.
+- you must submit a completed project that fulfills the scope specified in your project proposal, as approved by the instructor.
+
+Grading Scale is
+
+| Overall Score  |  Grade   |
+|:--------------:|:--------:|
+|  85% and up    |    A     |
+|  80% - 85%     |    B+    |
+|  75% - 80%     |    B     |
+|  70% - 75%     |    C+    |
+|  65% - 70%     |    C     |
+|  60% - 65%     |    D+    |
+|  50% - 60%     |    D     |
+|    < 50%       |    F     |
+
+## Use of Generative AI
+
+You may use generative AI to learn about a topic, perform research, and write code.
+
+All answers on any work you submit must be entirely composed and written by you, without AI. You may use a non-generative AI spelling and grammar checker.
+
+If you use generative AI to perform research to answer a question on an assignment, then include a statement of how you used AI in the assignment.
+
+> Rationale: Use AI to learn. Write the answers yourself to reinforce your own learning, synthesize knowledge, and validate your understanding.
+
+No use of AI on midterm or final assessments, unless explicitly allowed by instructor.
 
 ## Semester Dates
 

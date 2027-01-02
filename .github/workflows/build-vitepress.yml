@@ -1,7 +1,7 @@
 name: Build VitePress site for GitHub Pages
 
 on:
-  #push:
+  # push:
   #  branches: [main, master]
   workflow_call:
   workflow_dispatch:
