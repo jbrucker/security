@@ -17,9 +17,21 @@ Obtain a good understanding of and ability to apply:
 3. Policies, mechanisms, and common tools for computer security
 4. Sources of knowledge and current information about cybersecurity
 
-## Class Meetings
+## Class Meetings and Locations
 
-Class meets Thursday 9:00 - 12:00, CPE Room 709.
+ Description                  | Where
+:-----------------------------|:---------------------
+Class Meeting                 | CPE Room 709, Thursday 9:00 - 12:00
+Instructor                    | James Brucker, CPE 417  
+Weekly Schedule & Assignments | [Google Classroom][google-classroom] Code: **`bvxe6o5q`**
+Lecture Material & Summaries  | [Lecture Notes on github.io][lecture-notes]
+
+You are welcome to stop by my office any time, *except* Thursday morning before class (unless its urgent).  We can also meet online via Discord or Google Meet. 
+Email or message me to arrange a time.
+
+[google-classroom]: https://classroom.google.com/c/ODk0NTQwMzA3OTg3?cjc=bvxe6o5q
+[lecture-notes]: https://jbrucker.github.io/security/
+
 
 ## Topics
 
@@ -54,7 +66,7 @@ Class meets Thursday 9:00 - 12:00, CPE Room 709.
     - what to monitor and how
     - automated processing of logs
 
-7. Network security
+6. Network security
 
     - network design for security
     - partitioning and trust zones
@@ -62,31 +74,32 @@ Class meets Thursday 9:00 - 12:00, CPE Room 709.
     - detection, such as Intrusion Detection Systems & Honeypots
     - recovery
 
-8. Web Security Model, Mechanisms, and Technology
+7. Web Security Model, Mechanisms, and Technology
 
-9. Mobile Security
+8. Mobile Security
 
-10. Infrastructure Security?
+9. Infrastructure Security?
 
     - Google's Infrastructure Security as example
 
-11. Standards and Regulations
+10. Standards and Regulations
 
     - NIST Cybersecurity Framework (CSF)
 
-12. Social Engineering & Security
+11. Social Engineering & Security
 
     - phishing and other social engineering attacks
     - psychological factors used by attackers
     - the importance of security awareness and "training"
 
-13. Student reports and presentation on a security topic of their choice. Examples:
+12. Student reports and presentation on a security topic of their choice. Examples:
 
     - securing Email (email servers or email clients in an organization)
     - securing networks of IoT devices
-    - secure messaging, NIST special topics
     - the NIST *Cybersecurity Practices Guides* (NIST SP-1800 Series) cover specific applications and are a good source of topic ideas 
     - Complex but Very Impactful Project: [Cybersecurity Hygiene Service](projects/cyber-hygiene-service.md)
+
+---
 
 ## Evaluation
 
@@ -97,7 +110,7 @@ Class meets Thursday 9:00 - 12:00, CPE Room 709.
 | Assignments & Participation | 20 - 30% |
 | Project                     | 20 - 35% |
 
-Minimum Requirement to Pass
+Minimum Requirements
 
 - you must take the midterm and final evaluations.
 - you must submit a completed project that fulfills the scope specified in your project proposal, as approved by the instructor.

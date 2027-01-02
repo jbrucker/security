@@ -2,19 +2,19 @@
 title: Course Description
 --- 
 
- Location                   | Description          
+ Location                   | Description
 :---------------------------|:---------------------
 Class Meeting               | CPE Room 709, Thursday 9:00 - 12:00
 Instructor                  | James Brucker, CPE 417, [email("J","Brucker",7)](#code-for-email). 
-Weekly Material & Assignments | [Google Classroom][google-classroom] Code: `hz26zfhg` 
-Lecture Material & Summaries | [Lecture Notes][lecture-notes] 
+Weekly Material & Assignments | [Google Classroom][google-classroom] Code: **`bvxe6o5q`**
+Lecture Material & Summaries  | [Lecture Notes][lecture-notes]
 
 You are welcome to stop by my office any time, *except* Thursday morning before class (unless its urgent).  
 
 We can also meet online via Discord or Google Meet. 
 Email or message me to arrange a time.
 
-[google-classroom]: https://classroom.google.com/w/ODM3MzAzOTc1Mjgz/t/all
+[google-classroom]: https://classroom.google.com/c/ODk0NTQwMzA3OTg3?cjc=bvxe6o5q/
 [lecture-notes]: https://jbrucker.github.io/security/
 
 
